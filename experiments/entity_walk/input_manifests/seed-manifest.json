@@ -1,0 +1,9 @@
+{
+  "source": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/trace-counts/wistell-1m-083.meta",
+  "validation": "All 15 banks have byte-identical source coordinates to corresponding prefix of original million-particle metadata-associated bank. Seeds supplied by uniform barycentric generation, no search inference.",
+  "files": {
+    "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/seeds-10000.bin": "e1d8715576a8e8689a7a0355184ebf79a9026064c896b1f24878a6239689dbf0",
+    "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/seeds-1000000.bin": "c68ca5b68fad57448ca218c5a5f6c0e466708746f992e3f305d7ee514986da34",
+    "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/seeds-100000.bin": "f6f7c30efb2ad35071b8a196abe2cdf7c9c6b9fc4cdf8abeca031537f4cc0afa"
+  }
+}

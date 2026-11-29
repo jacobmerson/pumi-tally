@@ -1,0 +1,154 @@
+Reading the Omega_h mesh /users/mersoj2/code/Pumi-Tally Example Case/wistell-D-bb-finemesh.osh to tally with tracklength estimator
+PumiPIC Loaded mesh /users/mersoj2/code/Pumi-Tally Example Case/wistell-D-bb-finemesh.osh with 5716740 elements
+Ngraph global stats <vtx edges pins>: 2 1 1
+PumiPIC mesh partitioned
+PumiPIC Using CPU for simulation...
+building DPS
+[INFO] Particle handler at boundary with 5716740 elements and 0 x points size (3 * n_particles)
+PumiPIC Mesh and data structure created with 5716740 and 105008 as particle structure capacity
+NATIVE_TALLY coordinate_limit=7579.1134827951009 particle_fields=7
+REPLAY_GEOMETRY_SETUP seconds=47.496257761000003
+REPLAY_CASE_BEGIN round=0 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-0001.bin repetitions=3
+REPLAY_EXPECTED particles=100000 flux=1657.5846298517738
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=-1 seconds=0.015201579999999999
+REPLAY_BATCH_FLUX sum=1657.5846298517761
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=0 seconds=0.016067794
+REPLAY_BATCH_FLUX sum=1657.5846298517761
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=1 seconds=0.017039045999999999
+REPLAY_BATCH_FLUX sum=1657.5846298517761
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=4e-05 state=0
+REPLAY_TIME repetition=2 seconds=0.015933757999999999
+REPLAY_BATCH_FLUX sum=1657.5846298517761
+REPLAY_RESULT particles=100000 median_seconds=0.016067794 repetitions=3
+REPLAY_CASE_END round=0 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-0001.bin
+REPLAY_CASE_BEGIN round=0 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-01.bin repetitions=3
+REPLAY_EXPECTED particles=100000 flux=165417.45597096067
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=-1 seconds=0.022628280000000001
+REPLAY_BATCH_FLUX sum=165417.45597095869
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=0 seconds=0.022131145000000001
+REPLAY_BATCH_FLUX sum=165417.45597095869
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=0.0001 state=0
+REPLAY_TIME repetition=1 seconds=0.022016358
+REPLAY_BATCH_FLUX sum=165417.45597095869
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=2 seconds=0.021807234000000002
+REPLAY_BATCH_FLUX sum=165417.45597095869
+REPLAY_RESULT particles=100000 median_seconds=0.022016358 repetitions=3
+REPLAY_CASE_END round=0 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-01.bin
+REPLAY_CASE_BEGIN round=0 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-083.bin repetitions=3
+REPLAY_EXPECTED particles=100000 flux=1353292.1015356155
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=3e-05 state=0
+REPLAY_TIME repetition=-1 seconds=0.067481052999999999
+REPLAY_BATCH_FLUX sum=1353292.1015356074
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=3e-05 state=0
+REPLAY_TIME repetition=0 seconds=0.066799624000000002
+REPLAY_BATCH_FLUX sum=1353292.1015356074
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=9e-05 state=0
+REPLAY_TIME repetition=1 seconds=0.066726856000000001
+REPLAY_BATCH_FLUX sum=1353292.1015356074
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=3e-05 state=0
+REPLAY_TIME repetition=2 seconds=0.066550710999999999
+REPLAY_BATCH_FLUX sum=1353292.1015356074
+REPLAY_RESULT particles=100000 median_seconds=0.066726856000000001 repetitions=3
+REPLAY_CASE_END round=0 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-083.bin
+REPLAY_CASE_BEGIN round=0 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-10.bin repetitions=1
+REPLAY_EXPECTED particles=100000 flux=13664184.300225614
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=-1 seconds=0.53533680100000003
+REPLAY_BATCH_FLUX sum=13664184.300225805
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=0 seconds=0.54098041399999997
+REPLAY_BATCH_FLUX sum=13664184.300225805
+REPLAY_RESULT particles=100000 median_seconds=0.54098041399999997 repetitions=1
+REPLAY_CASE_END round=0 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-10.bin
+REPLAY_CASE_BEGIN round=1 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-10.bin repetitions=1
+REPLAY_EXPECTED particles=100000 flux=13664184.300225614
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=-1 seconds=0.53893773499999997
+REPLAY_BATCH_FLUX sum=13664184.300225805
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=0 seconds=0.53319047399999997
+REPLAY_BATCH_FLUX sum=13664184.300225805
+REPLAY_RESULT particles=100000 median_seconds=0.53319047399999997 repetitions=1
+REPLAY_CASE_END round=1 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-10.bin
+REPLAY_CASE_BEGIN round=1 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-083.bin repetitions=3
+REPLAY_EXPECTED particles=100000 flux=1353292.1015356155
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=0.00011 state=0
+REPLAY_TIME repetition=-1 seconds=0.067759646000000007
+REPLAY_BATCH_FLUX sum=1353292.1015356074
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=0 seconds=0.067051425999999997
+REPLAY_BATCH_FLUX sum=1353292.1015356074
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=9e-05 state=0
+REPLAY_TIME repetition=1 seconds=0.067097904999999999
+REPLAY_BATCH_FLUX sum=1353292.1015356074
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=2 seconds=0.067051695999999994
+REPLAY_BATCH_FLUX sum=1353292.1015356074
+REPLAY_RESULT particles=100000 median_seconds=0.067051695999999994 repetitions=3
+REPLAY_CASE_END round=1 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-083.bin
+REPLAY_CASE_BEGIN round=1 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-01.bin repetitions=3
+REPLAY_EXPECTED particles=100000 flux=165417.45597096067
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=-1 seconds=0.02264528
+REPLAY_BATCH_FLUX sum=165417.45597095869
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=0 seconds=0.022027728
+REPLAY_BATCH_FLUX sum=165417.45597095869
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=3e-05 state=0
+REPLAY_TIME repetition=1 seconds=0.022006558999999998
+REPLAY_BATCH_FLUX sum=165417.45597095869
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=2 seconds=0.022048028000000001
+REPLAY_BATCH_FLUX sum=165417.45597095869
+REPLAY_RESULT particles=100000 median_seconds=0.022027728 repetitions=3
+REPLAY_CASE_END round=1 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-01.bin
+REPLAY_CASE_BEGIN round=1 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-0001.bin repetitions=3
+REPLAY_EXPECTED particles=100000 flux=1657.5846298517738
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=5e-05 state=0
+REPLAY_TIME repetition=-1 seconds=0.015405054
+REPLAY_BATCH_FLUX sum=1657.5846298517761
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=9e-05 state=0
+REPLAY_TIME repetition=0 seconds=0.015148131
+REPLAY_BATCH_FLUX sum=1657.5846298517761
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=1 seconds=0.015013126
+REPLAY_BATCH_FLUX sum=1657.5846298517761
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=2 seconds=0.015005846
+REPLAY_BATCH_FLUX sum=1657.5846298517761
+REPLAY_RESULT particles=100000 median_seconds=0.015013126 repetitions=3
+REPLAY_CASE_END round=1 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-0001.bin

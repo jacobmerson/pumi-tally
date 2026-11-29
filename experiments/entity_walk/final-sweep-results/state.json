@@ -1,0 +1,28 @@
+{
+  "phase": "complete",
+  "session": null,
+  "scope": "Final CPU/GPU methods: 15 cases each, two rounds. Three GPU variants include original controls and two input-registration modes; original CPU controls at ratios .001/.1/.83 only.",
+  "no_push": true,
+  "gpu_executable": "build/replay-walk-mapped/replay_transport",
+  "cpu_source": "build/final-sweep-app/src/pumitally",
+  "cpu_checks": "build/final-sweep-checks/results.json",
+  "source_difference": "CPU direct-pointer input branch enables same final fused scalar walker and fixed-weight callback; original CUDA executable preserved byte-for-byte",
+  "results": "build/final-sweep-results/comparison.json",
+  "driver": "captured_scripts/run_final_sweep_cpu_priority.py",
+  "valid_case_rounds": 138,
+  "benchmark_processes": 99,
+  "measured_calls": 390,
+  "max_relative_tally_error": 1.1713051642063917e-13,
+  "failures": [],
+  "cpu": "AMD Ryzen 9 3900X; OMP_NUM_THREADS=2; OMP_PROC_BIND=false",
+  "gpu": "RTX 2060 SUPER; sm_75",
+  "limitations": [
+    "One 3D Wistell-D mesh with 5716740 tetrahedra; no mesh-size scaling sweep",
+    "Single MPI rank and DPS backend only",
+    "Original CPU controls measured only at MFP ratios .001, .1, .83; final CPU method measured at all five ratios",
+    "Whole API combines traversal, storage, launch fusion and input handling; not pure algorithm speedup",
+    "CPU direct-host-pointer counterpart of final CUDA fused-input body",
+    "Setup, source reset and one-time external pin registration excluded; per-call-registration variant includes registration overhead",
+    "Aggregate weighted-path oracle on Wistell; separate analytic cube checks validate per-cell tallies"
+  ]
+}

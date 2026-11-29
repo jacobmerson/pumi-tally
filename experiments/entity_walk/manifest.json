@@ -1,0 +1,45 @@
+{
+  "purpose": "Local research backup of the final measured PumiTally implementation and timing/check artifacts; no GitHub writes.",
+  "pumipic_commit": "e9dec8d",
+  "pumitally_integration_commit": "a001b7c",
+  "pumitally_fused_commit": "8692c57",
+  "production_source": "../../src/pumitally",
+  "enable": {
+    "cmake": [
+      "PUMITALLY_NATIVE_ENTITY_WALK=ON",
+      "PUMITALLY_USE_KOKKOS_CUDA=ON for CUDA"
+    ],
+    "environment": {
+      "PUMITALLY_FUSED_MAPPED": "1"
+    },
+    "pinned_inputs": "Caller-owned mapped/pinned inputs can be reused; lifetime must cover the blocking API call. Otherwise per-call registration is included."
+  },
+  "fixture": "seeded_preparation.patch modifies CopyInitialPosition only and is active only with PUMITALLY_REPLAY_SEEDED_PREPARATION and PUMITALLY_REPLAY_SEEDS. It never belongs in the transport hot path. prepare_cpu_fixture.py creates a separate source tree.",
+  "measured_gpu": "measured_gpu_source.patch recovers the exact GPU-only source used by the full timing sweep; canonical source additionally enables the identical CPU body with direct host pointers.",
+  "captured_scripts": "Archival orchestration scripts retain original machine paths; public test/replay/run_replays.py accepts paths as arguments.",
+  "corpus": "Particle-bank binaries and user mesh are not committed. test/replay_transport.cpp regenerates deterministic banks using PUMIPIC_WALK_START=uniform. All fifteen source-coordinate banks were validated against the metadata-associated million-particle prefix; independent long-double barycentric check found no outside sources.",
+  "coverage": {
+    "mesh_elements": 5716740,
+    "dimensions": 3,
+    "backend": "DPS",
+    "mpi_ranks": 1,
+    "precision": "FP64",
+    "counts": [
+      10000,
+      100000,
+      1000000
+    ],
+    "ratios": [
+      0.001,
+      0.1,
+      0.83,
+      10,
+      100
+    ],
+    "cpu_threads": 2,
+    "cpu": "Ryzen 9 3900X",
+    "gpu": "RTX 2060 SUPER"
+  },
+  "original_control": "element_control holds the exact five tracing headers used by the original API control; optional header pin can select them.",
+  "results": "final-sweep-results includes accepted paired comparisons and raw logs; partial/unseeded diagnostics are explicitly separate. Benchmark-only source placement is excluded from all API timings."
+}

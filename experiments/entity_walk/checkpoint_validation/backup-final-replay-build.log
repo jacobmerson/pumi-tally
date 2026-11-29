@@ -1,0 +1,12 @@
+[ 12%] Building CXX object CMakeFiles/replay_api_smoke.dir/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/test/replay_api_smoke.cpp.o
+[ 25%] Linking CXX executable replay_api_smoke
+[ 25%] Built target replay_api_smoke
+[ 37%] Building CXX object CMakeFiles/replay_mesh_check.dir/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/test/replay_mesh_check.cpp.o
+[ 50%] Linking CXX executable replay_mesh_check
+[ 50%] Built target replay_mesh_check
+[ 62%] Building CXX object CMakeFiles/replay_transport.dir/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/test/replay_transport.cpp.o
+[ 75%] Linking CXX executable replay_transport
+[ 75%] Built target replay_transport
+[ 87%] Building CXX object CMakeFiles/replay_reactivation.dir/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/test/replay_reactivation.cpp.o
+[100%] Linking CXX executable replay_reactivation
+[100%] Built target replay_reactivation

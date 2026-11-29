@@ -1,0 +1,7 @@
+[
+  {
+    "issue": "Batch harness initially required two input banks, rejecting the single MFP100 group before construction/tracing.",
+    "fix": "Allow one bank; transport code unchanged.",
+    "retained": "90 validated GPU case-rounds and 8 validated CPU case-rounds."
+  }
+]

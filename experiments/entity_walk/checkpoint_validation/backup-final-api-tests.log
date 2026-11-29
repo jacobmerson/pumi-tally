@@ -1,0 +1,18 @@
+Internal ctest changing into directory: /users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/replay-backup-final
+Test project /users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/replay-backup-final
+    Start 1: create_cube
+1/6 Test #1: create_cube ......................   Passed    0.48 sec
+    Start 2: public_api
+2/6 Test #2: public_api .......................   Passed    0.38 sec
+    Start 3: verify_score
+3/6 Test #3: verify_score .....................   Passed    0.34 sec
+    Start 4: padded_weight_copy
+4/6 Test #4: padded_weight_copy ...............   Passed    0.94 sec
+    Start 5: reactivation
+5/6 Test #5: reactivation .....................   Passed    0.41 sec
+    Start 6: verify_reactivation
+6/6 Test #6: verify_reactivation ..............   Passed    0.34 sec
+
+100% tests passed, 0 tests failed out of 6
+
+Total Test time (real) =   2.89 sec

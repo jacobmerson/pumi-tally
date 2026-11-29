@@ -1,0 +1,35 @@
+-- The CXX compiler identification is GNU 12.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /users/mersoj2/spack/spack/opt/spack/linux-zen2/compiler-wrapper-1.1.0-c7k4ln4k5prdsklj33wtwnzepxt6gson/libexec/spack/gcc/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found MPI_CXX: /opt/scorec/spack/rhel9/v0201_4/install/linux-rhel9-x86_64/gcc-12.3.0/mpich-4.1.1-xpoyz4tqgfxtrm6m7qq67q4ccp5pnlre/lib/libmpicxx.so (found version "4.0") 
+-- Found MPI: TRUE (found version "4.0")  
+-- Found ZLIB: /users/mersoj2/spack/spack/opt/spack/linux-zen2/zlib-ng-2.3.3-cmu45hmt5tlsum5kbuv5gmdhoserjqgt/lib/libz.so (found version "1.3.1") 
+-- Found CUDAToolkit: /opt/scorec/spack/rhel9/v0201_4/install/linux-rhel9-x86_64/gcc-12.3.0/cuda-12.1.1-zxa4mskqvbkiefzkvnuatlq7skxjnzt6/include (found version "12.1.105") 
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Enabled Kokkos devices: SERIAL;CUDA
+CMake Warning at /users/mersoj2/spack/spack/opt/spack/linux-zen2/kokkos-4.7.04-xoemesmwexxgl4c64l5zybd3sutl723n/lib64/cmake/Kokkos/KokkosConfigCommon.cmake:59 (message):
+  The installed Kokkos configuration does not support CXX extensions.
+  Forcing -DCMAKE_CXX_EXTENSIONS=Off
+Call Stack (most recent call first):
+  /users/mersoj2/spack/spack/opt/spack/linux-zen2/kokkos-4.7.04-xoemesmwexxgl4c64l5zybd3sutl723n/lib64/cmake/Kokkos/KokkosConfig.cmake:43 (include)
+  /users/mersoj2/spack/spack/opt/spack/linux-zen2/omega-h-11.4.0-scorec-ynjtbyvw7fjogfubmj24zr4dy4cxc2pg/lib64/cmake/Omega_h/Omega_hConfig.cmake:20 (find_package)
+  /users/mersoj2/spack/spack/opt/spack/linux-zen2/omega-h-11.4.0-scorec-ynjtbyvw7fjogfubmj24zr4dy4cxc2pg/lib64/cmake/Omega_h/Omega_hConfig.cmake:42 (latest_find_dependency)
+  /users/mersoj2/spack/spack/opt/spack/linux-zen2/cmake-3.25.3-os5aaslgu4mjzsetufcgwtvcohssst5s/share/cmake-3.25/Modules/CMakeFindDependencyMacro.cmake:47 (find_package)
+  /users/mersoj2/code/pumi-pic/build/tally-deps/cuda/lib/cmake/pumipic/pumipicConfig.cmake:16 (find_dependency)
+  CMakeLists.txt:3 (find_package)
+
+
+-- kokkos_launch_compiler is enabled globally. C++ compiler commands with -DKOKKOS_DEPENDENCE will be redirected to the appropriate compiler for Kokkos
+-- Enabled Kokkos devices: SERIAL;CUDA
+-- kokkos_launch_compiler is enabled globally. C++ compiler commands with -DKOKKOS_DEPENDENCE will be redirected to the appropriate compiler for Kokkos
+-- Found MPI: TRUE (found version "4.0") found components: CXX 
+-- Enabled Kokkos devices: SERIAL;CUDA
+-- kokkos_launch_compiler is enabled globally. C++ compiler commands with -DKOKKOS_DEPENDENCE will be redirected to the appropriate compiler for Kokkos
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/replay-backup-final

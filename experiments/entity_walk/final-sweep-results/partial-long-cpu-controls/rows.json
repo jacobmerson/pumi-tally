@@ -1,0 +1,1656 @@
+[
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.001,
+    "samples_ms": [
+      9.102767,
+      9.108037,
+      9.162255
+    ],
+    "median_ms": 9.108037,
+    "max_relative_tally_error": 2.0402878696846685e-15,
+    "process_seconds": 3.5268233101814985,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n10000-r0001-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.001,
+    "samples_ms": [
+      0.191835,
+      0.18824400000000002,
+      0.193544
+    ],
+    "median_ms": 0.191835,
+    "max_relative_tally_error": 2.0402878696846685e-15,
+    "process_seconds": 2.97974749840796,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n10000-r0001-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.001,
+    "samples_ms": [
+      0.551094,
+      0.542354,
+      0.5417529999999999
+    ],
+    "median_ms": 0.542354,
+    "max_relative_tally_error": 2.0402878696846685e-15,
+    "process_seconds": 2.9783595390617847,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n10000-r0001-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.1,
+    "samples_ms": [
+      23.408638,
+      26.520065,
+      23.215863
+    ],
+    "median_ms": 23.408638,
+    "max_relative_tally_error": 2.1786192717024222e-15,
+    "process_seconds": 3.430884810164571,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n10000-r01-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.1,
+    "samples_ms": [
+      0.23589300000000002,
+      0.232953,
+      0.236603
+    ],
+    "median_ms": 0.23589300000000002,
+    "max_relative_tally_error": 2.1786192717024222e-15,
+    "process_seconds": 2.980713947676122,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n10000-r01-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.1,
+    "samples_ms": [
+      0.627142,
+      0.609452,
+      0.613712
+    ],
+    "median_ms": 0.613712,
+    "max_relative_tally_error": 2.1786192717024222e-15,
+    "process_seconds": 3.0271015660837293,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n10000-r01-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.83,
+    "samples_ms": [
+      134.774305,
+      134.652229,
+      134.675478
+    ],
+    "median_ms": 134.675478,
+    "max_relative_tally_error": 9.36327519993299e-15,
+    "process_seconds": 4.177081045694649,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n10000-r083-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.83,
+    "samples_ms": [
+      0.580763,
+      0.586542,
+      0.581433
+    ],
+    "median_ms": 0.581433,
+    "max_relative_tally_error": 9.36327519993299e-15,
+    "process_seconds": 2.9769343324005604,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n10000-r083-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.83,
+    "samples_ms": [
+      0.9779610000000001,
+      0.963881,
+      0.9679610000000001
+    ],
+    "median_ms": 0.9679610000000001,
+    "max_relative_tally_error": 9.36327519993299e-15,
+    "process_seconds": 3.021825285628438,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n10000-r083-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 10.0,
+    "samples_ms": [
+      1014.3835889999999,
+      1016.6579600000001,
+      1013.2724019999999
+    ],
+    "median_ms": 1014.3835889999999,
+    "max_relative_tally_error": 5.063722372031881e-15,
+    "process_seconds": 10.390973517671227,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n10000-r10-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 10.0,
+    "samples_ms": [
+      3.798616,
+      3.802756,
+      3.797566
+    ],
+    "median_ms": 3.798616,
+    "max_relative_tally_error": 5.063722372031881e-15,
+    "process_seconds": 3.032111936248839,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n10000-r10-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 10.0,
+    "samples_ms": [
+      4.167095,
+      4.165765,
+      4.162975
+    ],
+    "median_ms": 4.165765,
+    "max_relative_tally_error": 5.063722372031881e-15,
+    "process_seconds": 3.032106946222484,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n10000-r10-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 100.0,
+    "samples_ms": [
+      1708.4225099999999,
+      1707.238266,
+      1720.411832
+    ],
+    "median_ms": 1708.4225099999999,
+    "max_relative_tally_error": 5.491829314944418e-15,
+    "process_seconds": 15.303863461129367,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n10000-r100-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 100.0,
+    "samples_ms": [
+      8.833494,
+      8.853034,
+      8.840955
+    ],
+    "median_ms": 8.840955,
+    "max_relative_tally_error": 5.2884282292057355e-15,
+    "process_seconds": 3.124872642569244,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n10000-r100-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 100.0,
+    "samples_ms": [
+      9.249832,
+      9.241833,
+      9.249432
+    ],
+    "median_ms": 9.249432,
+    "max_relative_tally_error": 5.2884282292057355e-15,
+    "process_seconds": 3.024340808391571,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n10000-r100-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 0.001,
+    "samples_ms": [
+      11.785186,
+      12.536152999999999,
+      12.600781999999999
+    ],
+    "median_ms": 12.536152999999999,
+    "max_relative_tally_error": 5.349695685268882e-15,
+    "process_seconds": 3.4833092158660293,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n100000-r0001-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 0.001,
+    "samples_ms": [
+      0.846525,
+      0.863344,
+      0.8359949999999999
+    ],
+    "median_ms": 0.846525,
+    "max_relative_tally_error": 5.212524001031218e-15,
+    "process_seconds": 3.1218857830390334,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n100000-r0001-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 0.001,
+    "samples_ms": [
+      1.738948,
+      1.724988,
+      1.727428
+    ],
+    "median_ms": 1.727428,
+    "max_relative_tally_error": 5.212524001031218e-15,
+    "process_seconds": 3.1292044119909406,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n100000-r0001-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 0.1,
+    "samples_ms": [
+      36.502175,
+      33.746077,
+      33.361089
+    ],
+    "median_ms": 33.746077,
+    "max_relative_tally_error": 1.442722041300841e-14,
+    "process_seconds": 3.622512568719685,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n100000-r01-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 0.1,
+    "samples_ms": [
+      0.915023,
+      0.900643,
+      0.911113
+    ],
+    "median_ms": 0.911113,
+    "max_relative_tally_error": 1.442722041300841e-14,
+    "process_seconds": 3.1730861654505134,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n100000-r01-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 0.1,
+    "samples_ms": [
+      1.65427,
+      1.644321,
+      1.63806
+    ],
+    "median_ms": 1.644321,
+    "max_relative_tally_error": 1.442722041300841e-14,
+    "process_seconds": 3.125010338611901,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n100000-r01-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 0.83,
+    "samples_ms": [
+      206.217442,
+      207.89154100000002,
+      208.634229
+    ],
+    "median_ms": 207.89154100000002,
+    "max_relative_tally_error": 1.7892949284582205e-14,
+    "process_seconds": 4.825185906141996,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n100000-r083-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 0.83,
+    "samples_ms": [
+      2.560994,
+      2.538464,
+      2.536695
+    ],
+    "median_ms": 2.538464,
+    "max_relative_tally_error": 1.7892949284582205e-14,
+    "process_seconds": 3.2256738673895597,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n100000-r083-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 0.83,
+    "samples_ms": [
+      3.468596,
+      3.455487,
+      3.4891050000000003
+    ],
+    "median_ms": 3.468596,
+    "max_relative_tally_error": 1.7892949284582205e-14,
+    "process_seconds": 3.1226616175845265,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n100000-r083-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 10.0,
+    "samples_ms": [
+      1160.362227,
+      1162.505253,
+      1162.386687
+    ],
+    "median_ms": 1162.386687,
+    "max_relative_tally_error": 1.2268428158424225e-14,
+    "process_seconds": 11.48272470291704,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n100000-r10-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 10.0,
+    "samples_ms": [
+      22.015379000000003,
+      22.009439,
+      21.698759000000003
+    ],
+    "median_ms": 22.009439,
+    "max_relative_tally_error": 1.2268428158424225e-14,
+    "process_seconds": 3.2731119468808174,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n100000-r10-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 10.0,
+    "samples_ms": [
+      22.550904,
+      22.65096,
+      22.043999000000003
+    ],
+    "median_ms": 22.550904,
+    "max_relative_tally_error": 1.2268428158424225e-14,
+    "process_seconds": 3.3313408456742764,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n100000-r10-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 100.0,
+    "samples_ms": [
+      1784.417849,
+      1786.454429,
+      1785.2513450000001
+    ],
+    "median_ms": 1785.2513450000001,
+    "max_relative_tally_error": 1.6726963098275086e-14,
+    "process_seconds": 15.851075240410864,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n100000-r100-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 100.0,
+    "samples_ms": [
+      59.496255,
+      59.285221,
+      59.282821999999996
+    ],
+    "median_ms": 59.285221,
+    "max_relative_tally_error": 1.6726963098275086e-14,
+    "process_seconds": 3.5749956341460347,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n100000-r100-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 100000,
+    "ratio": 100.0,
+    "samples_ms": [
+      60.827624,
+      61.061867,
+      61.260412
+    ],
+    "median_ms": 61.061867,
+    "max_relative_tally_error": 1.6726963098275086e-14,
+    "process_seconds": 3.5286363875493407,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n100000-r100-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 0.001,
+    "samples_ms": [
+      27.026639000000003,
+      26.709449,
+      27.113836999999997
+    ],
+    "median_ms": 27.026639000000003,
+    "max_relative_tally_error": 2.967562066270696e-14,
+    "process_seconds": 6.735662924125791,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n1000000-r0001-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 0.001,
+    "samples_ms": [
+      7.168604,
+      7.111827,
+      7.1574860000000005
+    ],
+    "median_ms": 7.1574860000000005,
+    "max_relative_tally_error": 2.989544007502331e-14,
+    "process_seconds": 4.225863431580365,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n1000000-r0001-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 0.001,
+    "samples_ms": [
+      10.750627,
+      10.805616,
+      10.859954
+    ],
+    "median_ms": 10.805616,
+    "max_relative_tally_error": 2.989544007502331e-14,
+    "process_seconds": 4.325657546520233,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n1000000-r0001-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 0.1,
+    "samples_ms": [
+      67.344459,
+      67.217022,
+      67.299861
+    ],
+    "median_ms": 67.299861,
+    "max_relative_tally_error": 2.0014347427160116e-14,
+    "process_seconds": 6.979639930650592,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n1000000-r01-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 0.1,
+    "samples_ms": [
+      6.749007,
+      6.7715570000000005,
+      6.737698
+    ],
+    "median_ms": 6.749007,
+    "max_relative_tally_error": 2.0014347427160116e-14,
+    "process_seconds": 4.224788412451744,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n1000000-r01-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 0.1,
+    "samples_ms": [
+      10.245842,
+      10.218273,
+      10.168385
+    ],
+    "median_ms": 10.218273,
+    "max_relative_tally_error": 2.0014347427160116e-14,
+    "process_seconds": 4.226473873481154,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n1000000-r01-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 0.83,
+    "samples_ms": [
+      319.380255,
+      319.288038,
+      319.47528200000005
+    ],
+    "median_ms": 319.380255,
+    "max_relative_tally_error": 1.584394228356368e-14,
+    "process_seconds": 8.587421530857682,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n1000000-r083-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 0.83,
+    "samples_ms": [
+      21.167005,
+      21.130665999999998,
+      21.176294
+    ],
+    "median_ms": 21.167005,
+    "max_relative_tally_error": 1.5981715694725104e-14,
+    "process_seconds": 4.327700547873974,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n1000000-r083-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 0.83,
+    "samples_ms": [
+      24.941302,
+      24.791897,
+      24.836224
+    ],
+    "median_ms": 24.836224,
+    "max_relative_tally_error": 1.5981715694725104e-14,
+    "process_seconds": 4.324671295471489,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n1000000-r083-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 10.0,
+    "samples_ms": [
+      2123.1738130000003,
+      2125.790684,
+      2126.854643
+    ],
+    "median_ms": 2125.790684,
+    "max_relative_tally_error": 1.1776838431802987e-14,
+    "process_seconds": 20.753684791736305,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n1000000-r10-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 10.0,
+    "samples_ms": [
+      193.506463,
+      193.709456,
+      193.74981599999998
+    ],
+    "median_ms": 193.709456,
+    "max_relative_tally_error": 1.1776838431802987e-14,
+    "process_seconds": 5.577856728807092,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n1000000-r10-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 10.0,
+    "samples_ms": [
+      197.06512600000002,
+      196.92701100000002,
+      196.97234899999998
+    ],
+    "median_ms": 196.97234899999998,
+    "max_relative_tally_error": 1.1776838431802987e-14,
+    "process_seconds": 5.528218247927725,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n1000000-r10-round0.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 100.0,
+    "samples_ms": [
+      4252.3933449999995,
+      4250.077895,
+      4249.5447110000005
+    ],
+    "median_ms": 4250.077895,
+    "max_relative_tally_error": 9.630731350141443e-15,
+    "process_seconds": 35.2512754900381,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n1000000-r100-round0.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 100.0,
+    "samples_ms": [
+      534.307505,
+      533.924807,
+      533.849149
+    ],
+    "median_ms": 533.924807,
+    "max_relative_tally_error": 9.500586331896288e-15,
+    "process_seconds": 7.731297314167023,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n1000000-r100-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 0,
+    "particles": 1000000,
+    "ratio": 100.0,
+    "samples_ms": [
+      538.264777,
+      538.1689600000001,
+      537.49109
+    ],
+    "median_ms": 538.1689600000001,
+    "max_relative_tally_error": 9.500586331896288e-15,
+    "process_seconds": 7.73322044685483,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n1000000-r100-round0.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.001,
+    "samples_ms": [
+      0.572873,
+      0.559403,
+      0.561613
+    ],
+    "median_ms": 0.561613,
+    "max_relative_tally_error": 2.0402878696846685e-15,
+    "process_seconds": 3.081373879685998,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n10000-r0001-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.001,
+    "samples_ms": [
+      0.187764,
+      0.186314,
+      0.18774500000000002
+    ],
+    "median_ms": 0.18774500000000002,
+    "max_relative_tally_error": 2.0402878696846685e-15,
+    "process_seconds": 3.0324582662433386,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n10000-r0001-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.001,
+    "samples_ms": [
+      8.99964,
+      8.909683,
+      8.892163
+    ],
+    "median_ms": 8.909683,
+    "max_relative_tally_error": 2.0402878696846685e-15,
+    "process_seconds": 3.375642997212708,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n10000-r0001-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.1,
+    "samples_ms": [
+      0.610232,
+      0.602672,
+      0.604722
+    ],
+    "median_ms": 0.604722,
+    "max_relative_tally_error": 2.1786192717024222e-15,
+    "process_seconds": 3.024435636587441,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n10000-r01-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.1,
+    "samples_ms": [
+      0.23913299999999998,
+      0.242312,
+      0.232843
+    ],
+    "median_ms": 0.23913299999999998,
+    "max_relative_tally_error": 2.1786192717024222e-15,
+    "process_seconds": 3.023921111598611,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n10000-r01-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.1,
+    "samples_ms": [
+      26.381688,
+      25.756127,
+      22.710028
+    ],
+    "median_ms": 25.756127,
+    "max_relative_tally_error": 2.1786192717024222e-15,
+    "process_seconds": 3.4814606523141265,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n10000-r01-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.83,
+    "samples_ms": [
+      0.98065,
+      0.970401,
+      0.968581
+    ],
+    "median_ms": 0.970401,
+    "max_relative_tally_error": 9.36327519993299e-15,
+    "process_seconds": 3.0223446981981397,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n10000-r083-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.83,
+    "samples_ms": [
+      0.581492,
+      0.581653,
+      0.5802729999999999
+    ],
+    "median_ms": 0.581492,
+    "max_relative_tally_error": 9.36327519993299e-15,
+    "process_seconds": 3.0255003375932574,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n10000-r083-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.83,
+    "samples_ms": [
+      136.69336800000002,
+      135.662959,
+      133.30186999999998
+    ],
+    "median_ms": 135.662959,
+    "max_relative_tally_error": 9.36327519993299e-15,
+    "process_seconds": 4.230231982655823,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n10000-r083-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 10.0,
+    "samples_ms": [
+      4.187874,
+      4.187564,
+      4.196034
+    ],
+    "median_ms": 4.187874,
+    "max_relative_tally_error": 5.063722372031881e-15,
+    "process_seconds": 3.0258711325004697,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n10000-r10-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 10.0,
+    "samples_ms": [
+      3.7991460000000004,
+      3.801096,
+      3.800246
+    ],
+    "median_ms": 3.800246,
+    "max_relative_tally_error": 5.063722372031881e-15,
+    "process_seconds": 3.123398876748979,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n10000-r10-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 10.0,
+    "samples_ms": [
+      1024.5735730000001,
+      1021.36739,
+      1021.3430400000001
+    ],
+    "median_ms": 1021.36739,
+    "max_relative_tally_error": 5.063722372031881e-15,
+    "process_seconds": 10.45139243453741,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n10000-r10-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 100.0,
+    "samples_ms": [
+      9.247662,
+      9.309611,
+      9.279502
+    ],
+    "median_ms": 9.279502,
+    "max_relative_tally_error": 5.2884282292057355e-15,
+    "process_seconds": 3.0758105451241136,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n10000-r100-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 100.0,
+    "samples_ms": [
+      8.825846,
+      8.838745,
+      8.841894
+    ],
+    "median_ms": 8.838745,
+    "max_relative_tally_error": 5.2884282292057355e-15,
+    "process_seconds": 3.07965434063226,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n10000-r100-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 100.0,
+    "samples_ms": [
+      1722.723551,
+      1722.472458,
+      1721.5625859999998
+    ],
+    "median_ms": 1722.472458,
+    "max_relative_tally_error": 5.491829314944418e-15,
+    "process_seconds": 15.361043225042522,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n10000-r100-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 0.001,
+    "samples_ms": [
+      1.631482,
+      1.600702,
+      1.641511
+    ],
+    "median_ms": 1.631482,
+    "max_relative_tally_error": 5.212524001031218e-15,
+    "process_seconds": 3.2310192864388227,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n100000-r0001-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 0.001,
+    "samples_ms": [
+      0.840625,
+      0.829915,
+      0.836825
+    ],
+    "median_ms": 0.836825,
+    "max_relative_tally_error": 5.212524001031218e-15,
+    "process_seconds": 3.1252728700637817,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n100000-r0001-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 0.001,
+    "samples_ms": [
+      11.606651000000001,
+      11.442307000000001,
+      11.429357
+    ],
+    "median_ms": 11.442307000000001,
+    "max_relative_tally_error": 5.349695685268882e-15,
+    "process_seconds": 3.4258249402046204,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n100000-r0001-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 0.1,
+    "samples_ms": [
+      1.68116,
+      1.63812,
+      1.6771500000000001
+    ],
+    "median_ms": 1.6771500000000001,
+    "max_relative_tally_error": 1.442722041300841e-14,
+    "process_seconds": 3.1357503971084952,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n100000-r01-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 0.1,
+    "samples_ms": [
+      0.898163,
+      0.897853,
+      0.906293
+    ],
+    "median_ms": 0.898163,
+    "max_relative_tally_error": 1.442722041300841e-14,
+    "process_seconds": 3.125099896453321,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n100000-r01-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 0.1,
+    "samples_ms": [
+      37.405357,
+      33.171873999999995,
+      32.948481
+    ],
+    "median_ms": 33.171873999999995,
+    "max_relative_tally_error": 1.442722041300841e-14,
+    "process_seconds": 3.6332675153389573,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n100000-r01-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 0.83,
+    "samples_ms": [
+      3.493105,
+      3.466496,
+      3.485996
+    ],
+    "median_ms": 3.485996,
+    "max_relative_tally_error": 1.7892949284582205e-14,
+    "process_seconds": 3.1753972684964538,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n100000-r083-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 0.83,
+    "samples_ms": [
+      2.5402139999999997,
+      2.565703,
+      2.5405029999999997
+    ],
+    "median_ms": 2.5405029999999997,
+    "max_relative_tally_error": 1.7892949284582205e-14,
+    "process_seconds": 3.126309249550104,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n100000-r083-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 0.83,
+    "samples_ms": [
+      207.57447100000002,
+      209.796344,
+      207.487804
+    ],
+    "median_ms": 207.57447100000002,
+    "max_relative_tally_error": 1.7892949284582205e-14,
+    "process_seconds": 4.9513207115232944,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n100000-r083-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 10.0,
+    "samples_ms": [
+      22.488035,
+      22.280252,
+      22.642521
+    ],
+    "median_ms": 22.488035,
+    "max_relative_tally_error": 1.2268428158424225e-14,
+    "process_seconds": 3.2732296800240874,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n100000-r10-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 10.0,
+    "samples_ms": [
+      21.519294000000002,
+      22.482084999999998,
+      21.488364999999998
+    ],
+    "median_ms": 21.519294000000002,
+    "max_relative_tally_error": 1.2268428158424225e-14,
+    "process_seconds": 3.272409345023334,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n100000-r10-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 10.0,
+    "samples_ms": [
+      1161.312369,
+      1162.6274190000001,
+      1160.3045089999998
+    ],
+    "median_ms": 1161.312369,
+    "max_relative_tally_error": 1.2268428158424225e-14,
+    "process_seconds": 11.561142759397626,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n100000-r10-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 100.0,
+    "samples_ms": [
+      61.029018,
+      61.350389,
+      60.361618
+    ],
+    "median_ms": 61.029018,
+    "max_relative_tally_error": 1.6726963098275086e-14,
+    "process_seconds": 3.5240477034822106,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n100000-r100-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 100.0,
+    "samples_ms": [
+      59.9525,
+      59.373008999999996,
+      58.890613
+    ],
+    "median_ms": 59.373008999999996,
+    "max_relative_tally_error": 1.6726963098275086e-14,
+    "process_seconds": 3.4752888455986977,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n100000-r100-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 100000,
+    "ratio": 100.0,
+    "samples_ms": [
+      1787.505858,
+      1785.2789440000001,
+      1785.531017
+    ],
+    "median_ms": 1785.531017,
+    "max_relative_tally_error": 1.6726963098275086e-14,
+    "process_seconds": 15.883732144720852,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n100000-r100-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 0.001,
+    "samples_ms": [
+      10.728527999999999,
+      10.67451,
+      10.622661
+    ],
+    "median_ms": 10.67451,
+    "max_relative_tally_error": 2.989544007502331e-14,
+    "process_seconds": 4.32740122359246,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n1000000-r0001-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 0.001,
+    "samples_ms": [
+      7.116116,
+      7.132226,
+      7.191844000000001
+    ],
+    "median_ms": 7.132226,
+    "max_relative_tally_error": 2.989544007502331e-14,
+    "process_seconds": 4.225529350340366,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n1000000-r0001-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 0.001,
+    "samples_ms": [
+      26.920702000000002,
+      27.112657,
+      26.892453
+    ],
+    "median_ms": 26.920702000000002,
+    "max_relative_tally_error": 2.967562066270696e-14,
+    "process_seconds": 6.795735200867057,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n1000000-r0001-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 0.1,
+    "samples_ms": [
+      10.433027,
+      10.418787,
+      10.415137999999999
+    ],
+    "median_ms": 10.418787,
+    "max_relative_tally_error": 2.0014347427160116e-14,
+    "process_seconds": 4.225849382579327,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n1000000-r01-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 0.1,
+    "samples_ms": [
+      6.732328,
+      6.781077,
+      6.752497
+    ],
+    "median_ms": 6.752497,
+    "max_relative_tally_error": 2.0014347427160116e-14,
+    "process_seconds": 4.225042675621808,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n1000000-r01-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 0.1,
+    "samples_ms": [
+      67.194194,
+      67.25031200000001,
+      67.145255
+    ],
+    "median_ms": 67.194194,
+    "max_relative_tally_error": 2.0014347427160116e-14,
+    "process_seconds": 6.985633340664208,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n1000000-r01-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 0.83,
+    "samples_ms": [
+      24.506805,
+      24.462846,
+      24.613781000000003
+    ],
+    "median_ms": 24.506805,
+    "max_relative_tally_error": 1.5981715694725104e-14,
+    "process_seconds": 4.327053756453097,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n1000000-r083-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 0.83,
+    "samples_ms": [
+      21.101117,
+      21.158285,
+      21.147796
+    ],
+    "median_ms": 21.147796,
+    "max_relative_tally_error": 1.5981715694725104e-14,
+    "process_seconds": 4.32678437512368,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n1000000-r083-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 0.83,
+    "samples_ms": [
+      322.159252,
+      321.996887,
+      322.512221
+    ],
+    "median_ms": 322.159252,
+    "max_relative_tally_error": 1.584394228356368e-14,
+    "process_seconds": 8.68439159821719,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n1000000-r083-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 10.0,
+    "samples_ms": [
+      196.94368,
+      197.091855,
+      197.032818
+    ],
+    "median_ms": 197.032818,
+    "max_relative_tally_error": 1.1776838431802987e-14,
+    "process_seconds": 5.47604519687593,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n1000000-r10-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 10.0,
+    "samples_ms": [
+      192.124884,
+      192.672308,
+      192.968449
+    ],
+    "median_ms": 192.672308,
+    "max_relative_tally_error": 1.1776838431802987e-14,
+    "process_seconds": 5.486399540677667,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n1000000-r10-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 10.0,
+    "samples_ms": [
+      2105.297621,
+      2106.96084,
+      2107.733287
+    ],
+    "median_ms": 2106.96084,
+    "max_relative_tally_error": 1.1776838431802987e-14,
+    "process_seconds": 20.664471672847867,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n1000000-r10-round1.log"
+  },
+  {
+    "variant": "gpu_entity_register",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 100.0,
+    "samples_ms": [
+      536.999374,
+      537.228488,
+      537.3039259999999
+    ],
+    "median_ms": 537.228488,
+    "max_relative_tally_error": 9.500586331896288e-15,
+    "process_seconds": 7.781321982853115,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_register-n1000000-r100-round1.log"
+  },
+  {
+    "variant": "gpu_entity_pinned",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 100.0,
+    "samples_ms": [
+      534.357744,
+      534.943367,
+      534.0665730000001
+    ],
+    "median_ms": 534.357744,
+    "max_relative_tally_error": 9.500586331896288e-15,
+    "process_seconds": 7.732142377644777,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_entity_pinned-n1000000-r100-round1.log"
+  },
+  {
+    "variant": "gpu_element",
+    "profile": "gpu",
+    "round": 1,
+    "particles": 1000000,
+    "ratio": 100.0,
+    "samples_ms": [
+      4251.874335,
+      4251.845042,
+      4253.065796
+    ],
+    "median_ms": 4251.874335,
+    "max_relative_tally_error": 9.630731350141443e-15,
+    "process_seconds": 35.23943258076906,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/gpu_element-n1000000-r100-round1.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.001,
+    "samples_ms": [
+      1.9498820000000001,
+      1.9947519999999999,
+      1.9770809999999999
+    ],
+    "median_ms": 1.9770809999999999,
+    "max_relative_tally_error": 3.570503771948169e-15,
+    "elapsed_process_seconds": 47.777911806479096,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-ordinary-batch.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.1,
+    "samples_ms": [
+      2.876915,
+      3.73407,
+      2.5656350000000003
+    ],
+    "median_ms": 2.876915,
+    "max_relative_tally_error": 6.535857815107267e-15,
+    "elapsed_process_seconds": 47.84763994719833,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-ordinary-batch.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.83,
+    "samples_ms": [
+      7.371062,
+      7.396292,
+      7.380812
+    ],
+    "median_ms": 7.380812,
+    "max_relative_tally_error": 8.086464945396672e-15,
+    "elapsed_process_seconds": 47.93182172998786,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-ordinary-batch.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 10.0,
+    "samples_ms": [
+      55.16585
+    ],
+    "median_ms": 55.16585,
+    "max_relative_tally_error": 1.4009631895954868e-14,
+    "elapsed_process_seconds": 48.06911199260503,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-ordinary-batch.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 10.0,
+    "samples_ms": [
+      54.616286
+    ],
+    "median_ms": 54.616286,
+    "max_relative_tally_error": 1.4009631895954868e-14,
+    "elapsed_process_seconds": 48.20602895785123,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-ordinary-batch.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.83,
+    "samples_ms": [
+      7.418531,
+      7.4013409999999995,
+      7.380942
+    ],
+    "median_ms": 7.4013409999999995,
+    "max_relative_tally_error": 8.086464945396672e-15,
+    "elapsed_process_seconds": 48.290376965887845,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-ordinary-batch.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.1,
+    "samples_ms": [
+      2.570814,
+      2.566304,
+      2.569844
+    ],
+    "median_ms": 2.569844,
+    "max_relative_tally_error": 6.535857815107267e-15,
+    "elapsed_process_seconds": 48.35934780817479,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-ordinary-batch.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 0.001,
+    "samples_ms": [
+      1.839006,
+      1.799517,
+      1.807776
+    ],
+    "median_ms": 1.807776,
+    "max_relative_tally_error": 3.570503771948169e-15,
+    "elapsed_process_seconds": 48.42321706097573,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-ordinary-batch.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 100.0,
+    "samples_ms": [
+      173.3244
+    ],
+    "median_ms": 173.3244,
+    "max_relative_tally_error": 5.491829314944418e-15,
+    "elapsed_process_seconds": 47.934150415472686,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-large-envelope-batch.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 1,
+    "particles": 10000,
+    "ratio": 100.0,
+    "samples_ms": [
+      173.67826
+    ],
+    "median_ms": 173.67826,
+    "max_relative_tally_error": 5.491829314944418e-15,
+    "elapsed_process_seconds": 48.30916865449399,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-large-envelope-batch.log"
+  },
+  {
+    "variant": "cpu_element",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.001,
+    "samples_ms": [
+      556.063541,
+      556.491388,
+      557.799069
+    ],
+    "median_ms": 556.491388,
+    "max_relative_tally_error": 3.910551750228947e-15,
+    "elapsed_process_seconds": 6.942813003435731,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_element-n10000-ordinary-batch.log"
+  },
+  {
+    "variant": "cpu_element",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.1,
+    "samples_ms": [
+      1853.5679839999998,
+      1850.146006,
+      1884.098421
+    ],
+    "median_ms": 1853.5679839999998,
+    "max_relative_tally_error": 6.317995887937024e-15,
+    "elapsed_process_seconds": 14.439439844340086,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_element-n10000-ordinary-batch.log"
+  },
+  {
+    "variant": "cpu_element",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.83,
+    "samples_ms": [
+      9871.597842,
+      9853.7585,
+      9934.906299
+    ],
+    "median_ms": 9871.597842,
+    "max_relative_tally_error": 8.299266654486059e-15,
+    "elapsed_process_seconds": 54.05551688559353,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_element-n10000-ordinary-batch.log"
+  },
+  {
+    "variant": "cpu_element",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 10.0,
+    "samples_ms": [
+      75373.73066700001
+    ],
+    "median_ms": 75373.73066700001,
+    "max_relative_tally_error": 1.4009631895954868e-14,
+    "elapsed_process_seconds": 205.14215175248682,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_element-n10000-ordinary-batch.log"
+  }
+]

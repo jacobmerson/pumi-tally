@@ -1,0 +1,66 @@
+[
+  {
+    "variant": "cpu_element",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.001,
+    "samples_ms": [
+      554.9846550000001,
+      568.9193769999999,
+      555.082082
+    ],
+    "median_ms": 555.082082,
+    "max_relative_tally_error": 3.910551750228947e-15,
+    "process_seconds": 118.52002390567213,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_element-n10000-r0001-round0.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.001,
+    "samples_ms": [
+      1.765188,
+      1.764497,
+      1.7635669999999999
+    ],
+    "median_ms": 1.764497,
+    "max_relative_tally_error": 3.570503771948169e-15,
+    "process_seconds": 47.967526035383344,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-r0001-round0.log"
+  },
+  {
+    "variant": "cpu_element",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.1,
+    "samples_ms": [
+      1902.1716609999999,
+      1886.021195,
+      1870.201548
+    ],
+    "median_ms": 1886.021195,
+    "max_relative_tally_error": 6.317995887937024e-15,
+    "process_seconds": 125.75294050294906,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_element-n10000-r01-round0.log"
+  },
+  {
+    "variant": "cpu_entity",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 0.1,
+    "samples_ms": [
+      2.473257,
+      2.466618,
+      2.470187
+    ],
+    "median_ms": 2.470187,
+    "max_relative_tally_error": 6.535857815107267e-15,
+    "process_seconds": 48.32089338544756,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_entity-n10000-r01-round0.log"
+  }
+]

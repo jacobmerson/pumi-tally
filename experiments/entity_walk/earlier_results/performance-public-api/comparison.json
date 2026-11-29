@@ -1,0 +1,164 @@
+{
+  "summary": [
+    {
+      "particles": 100000,
+      "element_seconds": 0.20811635550000002,
+      "entity_seconds": 0.006531869500000001,
+      "speedup": 31.861683014334563
+    },
+    {
+      "particles": 1000000,
+      "element_seconds": 0.319283859,
+      "entity_seconds": 0.050746611,
+      "speedup": 6.291727717541572
+    }
+  ],
+  "rows": [
+    {
+      "round": 0,
+      "variant": "element",
+      "particles": 100000,
+      "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/performance-public-api/wistell-100k-083-element-round0.log",
+      "times_seconds": [
+        0.206498549,
+        0.208744151,
+        0.208701403
+      ],
+      "median_seconds": 0.208701403,
+      "max_relative_tally_error": 1.7892949284582205e-14
+    },
+    {
+      "round": 0,
+      "variant": "entity",
+      "particles": 100000,
+      "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/performance-public-api/wistell-100k-083-entity-round0.log",
+      "times_seconds": [
+        0.006509875,
+        0.006553864,
+        0.006569663
+      ],
+      "median_seconds": 0.006553864,
+      "max_relative_tally_error": 1.7892949284582205e-14
+    },
+    {
+      "round": 0,
+      "variant": "element",
+      "particles": 1000000,
+      "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/performance-public-api/wistell-1m-083-element-round0.log",
+      "times_seconds": [
+        0.318612323,
+        0.319580484,
+        0.319001952
+      ],
+      "median_seconds": 0.319001952,
+      "max_relative_tally_error": 1.584394228356368e-14
+    },
+    {
+      "round": 0,
+      "variant": "entity",
+      "particles": 1000000,
+      "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/performance-public-api/wistell-1m-083-entity-round0.log",
+      "times_seconds": [
+        0.050851018,
+        0.0507756,
+        0.050717622
+      ],
+      "median_seconds": 0.0507756,
+      "max_relative_tally_error": 1.5981715694725104e-14
+    },
+    {
+      "round": 1,
+      "variant": "entity",
+      "particles": 100000,
+      "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/performance-public-api/wistell-100k-083-entity-round1.log",
+      "times_seconds": [
+        0.006502035,
+        0.006579983,
+        0.006494596
+      ],
+      "median_seconds": 0.006502035,
+      "max_relative_tally_error": 1.7892949284582205e-14
+    },
+    {
+      "round": 1,
+      "variant": "element",
+      "particles": 100000,
+      "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/performance-public-api/wistell-100k-083-element-round1.log",
+      "times_seconds": [
+        0.207488099,
+        0.207531308,
+        0.209434421
+      ],
+      "median_seconds": 0.207531308,
+      "max_relative_tally_error": 1.7892949284582205e-14
+    },
+    {
+      "round": 1,
+      "variant": "entity",
+      "particles": 1000000,
+      "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/performance-public-api/wistell-1m-083-entity-round1.log",
+      "times_seconds": [
+        0.050831768,
+        0.050692992,
+        0.050644724
+      ],
+      "median_seconds": 0.050692992,
+      "max_relative_tally_error": 1.5981715694725104e-14
+    },
+    {
+      "round": 1,
+      "variant": "element",
+      "particles": 1000000,
+      "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/performance-public-api/wistell-1m-083-element-round1.log",
+      "times_seconds": [
+        0.318879515,
+        0.319565766,
+        0.319710591
+      ],
+      "median_seconds": 0.319565766,
+      "max_relative_tally_error": 1.584394228356368e-14
+    }
+  ],
+  "description": "Full PumiTally MoveToNextLocation API: host-event element control versus fused native entity callback; includes staging, origin checking and requested rebuilds. Each particle is reset to its supplied origin using CopyInitialPosition outside timing. Not a pure traversal-algorithm comparison.",
+  "executable_sha256": {
+    "element": "853eccf1903c1117347777ba1f435c36a5170c9dd2477250f3721a92dcb2bbda",
+    "entity": "92a43b9c31137db07ebf4a37a32d5e0ba3a391ba2cd7a03cdd9bf6617d6ddf63"
+  },
+  "input_sha256": {
+    "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/replay-input/wistell-100k-083.bin": "f33d96227e79ea717dd348efc778ddc5ed0d725d226b816ddb4ad02a8ab0ab4c",
+    "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/replay-input/wistell-1m-083.bin": "bd1e8e44568be1089e816f5420f9d5ab80e3a719a6f1057879ab21b2ef0cb168"
+  },
+  "mesh_elements": 5716740,
+  "mfp_over_mean_diameter": 0.83,
+  "mean_diameter": 24.322057794892817,
+  "setup_excluded": true,
+  "backend": "DPS",
+  "dim": 3,
+  "precision": "FP64",
+  "cuda_vector_length": 32,
+  "tests": {
+    "element_ctest": "4/4 passed; CUDA memcheck 0 errors",
+    "entity_ctest": "4/4 passed; CUDA memcheck 0 errors",
+    "before_fix_small_memcheck_errors": 46
+  },
+  "source_sha256": {
+    "src/pumitally/PumiTallyImpl.cpp": "f6c674958151286bda7bd21e9b55a50c44360f950c2932eae052e1561b80aa3f",
+    "src/pumitally/PumiTally.h": "e0be2012cb6ad300a3732ecbe55a960908f54b3a9a2b61c5cfb786fae7948ea8",
+    "src/pumitally/PumiTallyImpl.h": "b9355454ff5ee462535cc05072c1e2d3f5395d54fd5a39cbad9bdd9c4492ea0f",
+    "src/pumitally/NativeTallyTracer.cpp": "f6315ddf2678bb51ac0e435608b4d6231d9f5324bc57fefca7e0b365fa3fc873",
+    "src/pumitally/TrackLengthScore.h": "8c3ebef6c8885ec89ca45f9298ef20fd0b58de510cdcaf9c1ff9708c3632bce8",
+    "src/pumitally/PumiTally.cpp": "310733bf52534ab2e883d54d0f8e9381bfe4f0781d3ba71f684e613414f0aade",
+    "test/replay_transport.cpp": "2de29450cd19c585df5f94cd061ae32a275c5a2be2ff798d604044cf8e98eb1b"
+  },
+  "limitations": [
+    "Synthetic replay through the real PumiTally API; OpenMC not run.",
+    "Native adapter is single-rank DPS only.",
+    "Whole-call comparison combines fusion, storage and traversal differences; no fused-element control yet.",
+    "Wistell validation checks aggregate weighted path length; analytic cube test also checks individual cells."
+  ],
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 2060 SUPER",
+    "memory_MiB": 8192,
+    "driver": "590.48.01"
+  }
+}

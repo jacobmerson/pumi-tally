@@ -1,0 +1,34 @@
+Reading the Omega_h mesh /users/mersoj2/code/Pumi-Tally Example Case/wistell-D-bb-finemesh.osh to tally with tracklength estimator
+PumiPIC Loaded mesh /users/mersoj2/code/Pumi-Tally Example Case/wistell-D-bb-finemesh.osh with 5716740 elements
+Ngraph global stats <vtx edges pins>: 2 1 1
+PumiPIC mesh partitioned
+PumiPIC Using CPU for simulation...
+building DPS
+[INFO] Particle handler at boundary with 5716740 elements and 0 x points size (3 * n_particles)
+PumiPIC Mesh and data structure created with 5716740 and 105008 as particle structure capacity
+NATIVE_TALLY coordinate_limit=92932.113614900096 particle_fields=7
+REPLAY_GEOMETRY_SETUP seconds=47.239661787000003
+REPLAY_CASE_BEGIN round=0 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-100.bin repetitions=1
+REPLAY_EXPECTED particles=100000 flux=45878609.10402146
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=-1 seconds=1.7237271599999999
+REPLAY_BATCH_FLUX sum=45878609.104022339
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=0 seconds=1.7215127160000001
+REPLAY_BATCH_FLUX sum=45878609.104022339
+REPLAY_RESULT particles=100000 median_seconds=1.7215127160000001 repetitions=1
+REPLAY_CASE_END round=0 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-100.bin
+REPLAY_CASE_BEGIN round=1 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-100.bin repetitions=1
+REPLAY_EXPECTED particles=100000 flux=45878609.10402146
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=2e-05 state=0
+REPLAY_TIME repetition=-1 seconds=1.7219141840000001
+REPLAY_BATCH_FLUX sum=45878609.104022339
+REPLAY_SEEDED sources=100000
+MAPPED_FUSED used=1 registrations=0 prepare_ms=9e-05 state=0
+REPLAY_TIME repetition=0 seconds=1.7213916
+REPLAY_BATCH_FLUX sum=45878609.104022339
+REPLAY_RESULT particles=100000 median_seconds=1.7213916 repetitions=1
+REPLAY_CASE_END round=1 input=/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-100.bin

@@ -1,0 +1,16 @@
+Reading the Omega_h mesh /users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-checks/element/cube.osh to tally with tracklength estimator
+PumiPIC Loaded mesh /users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-checks/element/cube.osh with 6 elements
+Ngraph global stats <vtx edges pins>: 2 1 1
+PumiPIC mesh partitioned
+PumiPIC Using CPU for simulation...
+building DPS
+[INFO] Particle handler at boundary with 6 elements and 96 x points size (3 * n_particles)
+PumiPIC Mesh and data structure created with 6 and 32 as particle structure capacity
+REPLAY_BATCH_FLUX sum=5.4000000000000004
+[INFO] Writing flux mean and standard deviation of 1 batches
+
+[TIME] Initialization time     : 0.000170 seconds
+[TIME] Total time to tally     : 0.000289 seconds
+[TIME] VTK file write time     : 0.008181 seconds
+[TIME] Total PUMI-Tally time   : 0.008640 seconds
+PUBLIC_API_SMOKE completed; verify integrated flux=5.4 from fluxresult.osh

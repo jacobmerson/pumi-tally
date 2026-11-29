@@ -1,0 +1,60 @@
+--- a/src/pumitally/PumiTallyImpl.cpp
++++ b/src/pumitally/PumiTallyImpl.cpp
+@@ -5,6 +5,11 @@
+ #include <Omega_h_file.hpp>
+ #include <Omega_h_array_ops.hpp>
+ #include <cstdlib>
++#ifdef PUMITALLY_REPLAY_SEEDED_PREPARATION
++#include <fstream>
++#include <vector>
++#include <stdexcept>
++#endif
+ #include <Omega_h_mesh.hpp>
+ #include <Omega_h_shape.hpp>
+ #ifndef PUMITALLY_NATIVE_ENTITY_WALK
+@@ -57,6 +62,45 @@
+ 
+ void PumiTallyImpl::CopyInitialPositionToBuffer(double *init_particle_positions,
+                                                 const Omega_h::LO size) {
++#ifdef PUMITALLY_REPLAY_SEEDED_PREPARATION
++  // Benchmark preparation only: corpus generation supplies certified source
++  // regions. This branch is outside MoveToNextLocation and its timed interval.
++  if(const char* seed_path=std::getenv("PUMITALLY_REPLAY_SEEDS")) {
++    if(size!=num_particles*3)throw std::runtime_error("seed position size");
++    std::ifstream input(seed_path,std::ios::binary);char magic[8];std::uint64_t count=0;
++    input.read(magic,8);input.read(reinterpret_cast<char*>(&count),sizeof(count));
++    if(!input||std::string(magic,8)!="PSEED001"||count!=std::uint64_t(num_particles))throw std::runtime_error("seed corpus header");
++    std::vector<int> cells(count);input.read(reinterpret_cast<char*>(cells.data()),cells.size()*sizeof(int));
++    if(!input)throw std::runtime_error("seed corpus data");
++    for(int cell:cells)if(cell<0||cell>=p_picparts->mesh()->nelems())throw std::runtime_error("invalid source region");
++    auto* backend=dynamic_cast<pumipic::DPS<PPParticle>*>(pumipic_ptcls.get());
++    if(!backend)throw std::runtime_error("seeded fixture requires DPS");
++    auto origin=backend->template native_member<0>();auto destination=backend->template native_member<1>();
++    const auto logical=backend->template native_member<2>();auto flying=backend->template native_member<3>();
++    auto weight=backend->template native_member<4>();
++#ifdef PUMITALLY_NATIVE_ENTITY_WALK
++    auto entity=backend->template native_member<5>();auto dimension=backend->template native_member<6>();
++#else
++    pumipic::SearchStorage<PPParticle> search(pumipic_ptcls.get());
++#endif
++    typename PPPS::kkLidView parents("replay_seed_parents",backend->capacity());
++    const auto seeds=cells.data();const auto positions=init_particle_positions;
++    auto seed=PS_LAMBDA(int,int pid,bool mask) {
++      parents(pid)=-1;if(!mask)return;const int id=logical(pid);const int cell=seeds[id];
++      parents(pid)=cell;flying(pid)=1;weight(pid)=0;
++      for(int d=0;d<3;++d)origin(pid,d)=destination(pid,d)=positions[3*id+d];
++#ifdef PUMITALLY_NATIVE_ENTITY_WALK
++      entity(pid)=cell;dimension(pid)=3;
++#else
++      search.element(pid)=search.next(pid)=cell;search.face(pid)=search.last_exit(pid)=-1;search.done(pid)=0;
++      for(int d=0;d<3;++d)search.point(pid,d)=search.crossing(pid,d)=positions[3*id+d];
++#endif
++    };
++    backend->parallel_for(seed,"replay_seed_known_sources");backend->rebuild(parents);Kokkos::fence();
++    p_pumi_particle_at_elem_boundary_handler->MarkAsInitial(true);is_pumipic_initialized=true;
++    std::printf("REPLAY_SEEDED sources=%d\n",num_particles);return;
++  }
++#endif
+   // copy to host buffer
+   assert(size == num_particles * 3);
+   CopyLocationsToBuffer(init_particle_positions);

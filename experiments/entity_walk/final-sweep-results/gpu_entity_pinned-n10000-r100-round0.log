@@ -1,0 +1,26 @@
+REPLAY_MODE resident
+REPLAY_EXPECTED particles=10000 flux=4578749.2787132291
+Reading the Omega_h mesh /users/mersoj2/code/Pumi-Tally Example Case/wistell-D-bb-finemesh.osh to tally with tracklength estimator
+PumiPIC Loaded mesh /users/mersoj2/code/Pumi-Tally Example Case/wistell-D-bb-finemesh.osh with 5716740 elements
+Ngraph global stats <vtx edges pins>: 2 1 1
+PumiPIC mesh partitioned
+PumiPIC Using CPU for simulation...
+building DPS
+[INFO] Particle handler at boundary with 5716740 elements and 0 x points size (3 * n_particles)
+PumiPIC Mesh and data structure created with 5716740 and 10528 as particle structure capacity
+NATIVE_TALLY coordinate_limit=92932.113614900096 particle_fields=7
+REPLAY_INITIALIZATION seconds=2.813420679
+REPLAY_PIN_REGISTRATION seconds=0.00072632899999999995
+MAPPED_FUSED used=1 registrations=0 prepare_ms=0.00604 state=0
+REPLAY_TIME repetition=-1 seconds=0.0096171120000000006
+REPLAY_BATCH_FLUX sum=4578749.2787132049
+MAPPED_FUSED used=1 registrations=0 prepare_ms=0.00216 state=0
+REPLAY_TIME repetition=0 seconds=0.0088334940000000008
+REPLAY_BATCH_FLUX sum=4578749.2787132049
+MAPPED_FUSED used=1 registrations=0 prepare_ms=0.002139 state=0
+REPLAY_TIME repetition=1 seconds=0.0088530339999999992
+REPLAY_BATCH_FLUX sum=4578749.2787132049
+MAPPED_FUSED used=1 registrations=0 prepare_ms=0.00203 state=0
+REPLAY_TIME repetition=2 seconds=0.0088409549999999993
+REPLAY_BATCH_FLUX sum=4578749.2787132049
+REPLAY_RESULT particles=10000 median_seconds=0.0088409549999999993 repetitions=3

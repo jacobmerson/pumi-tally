@@ -1,0 +1,633 @@
+{
+  "summary": [
+    {
+      "particles": 10000,
+      "ratio": 0.001,
+      "tag": "0001",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 9.0512035,
+          "min_ms": 8.892163,
+          "max_ms": 9.162255,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 0.188004,
+          "min_ms": 0.186314,
+          "max_ms": 0.193544,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 48.1436751345716
+        },
+        "gpu_entity_register": {
+          "median_ms": 0.5552485,
+          "min_ms": 0.5417529999999999,
+          "max_ms": 0.572873,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 16.301175959953063
+        },
+        "cpu_element": {
+          "median_ms": 558.415983,
+          "min_ms": 556.916905,
+          "max_ms": 563.1161460000001,
+          "samples": 6,
+          "rounds": 2
+        },
+        "cpu_entity": {
+          "median_ms": 1.894444,
+          "min_ms": 1.799517,
+          "max_ms": 1.9947519999999999,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 294.76510416776637
+        }
+      }
+    },
+    {
+      "particles": 10000,
+      "ratio": 0.1,
+      "tag": "01",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 24.5823825,
+          "min_ms": 22.710028,
+          "max_ms": 26.520065,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 0.236248,
+          "min_ms": 0.232843,
+          "max_ms": 0.242312,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 104.05329357285564
+        },
+        "gpu_entity_register": {
+          "median_ms": 0.609842,
+          "min_ms": 0.602672,
+          "max_ms": 0.627142,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 40.309428507711836
+        },
+        "cpu_element": {
+          "median_ms": 1855.4304339999999,
+          "min_ms": 1851.097964,
+          "max_ms": 1868.515965,
+          "samples": 6,
+          "rounds": 2
+        },
+        "cpu_entity": {
+          "median_ms": 2.570329,
+          "min_ms": 2.5656350000000003,
+          "max_ms": 3.73407,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 721.86495736538
+        }
+      }
+    },
+    {
+      "particles": 10000,
+      "ratio": 0.83,
+      "tag": "083",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 134.7248915,
+          "min_ms": 133.30186999999998,
+          "max_ms": 136.69336800000002,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 0.5814625,
+          "min_ms": 0.5802729999999999,
+          "max_ms": 0.586542,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 231.70005202399125
+        },
+        "gpu_entity_register": {
+          "median_ms": 0.969491,
+          "min_ms": 0.963881,
+          "max_ms": 0.98065,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 138.9645613007238
+        },
+        "cpu_element": {
+          "median_ms": 9840.19367,
+          "min_ms": 9783.068073999999,
+          "max_ms": 9917.549694,
+          "samples": 6,
+          "rounds": 2
+        },
+        "cpu_entity": {
+          "median_ms": 7.388617,
+          "min_ms": 7.371062,
+          "max_ms": 7.418531,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 1331.8045406873844
+        }
+      }
+    },
+    {
+      "particles": 10000,
+      "ratio": 10.0,
+      "tag": "10",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 1019.0005000000001,
+          "min_ms": 1013.2724019999999,
+          "max_ms": 1024.5735730000001,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 3.799696,
+          "min_ms": 3.797566,
+          "max_ms": 3.802756,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 268.17948067424345
+        },
+        "gpu_entity_register": {
+          "median_ms": 4.1773295,
+          "min_ms": 4.162975,
+          "max_ms": 4.196034,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 243.93586859738983
+        },
+        "cpu_entity": {
+          "median_ms": 54.891068000000004,
+          "min_ms": 54.616286,
+          "max_ms": 55.16585,
+          "samples": 2,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "particles": 10000,
+      "ratio": 100.0,
+      "tag": "100",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 1720.987209,
+          "min_ms": 1707.238266,
+          "max_ms": 1722.723551,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 8.839849999999998,
+          "min_ms": 8.825846,
+          "max_ms": 8.853034,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 194.68511445329958
+        },
+        "gpu_entity_register": {
+          "median_ms": 9.249632,
+          "min_ms": 9.241833,
+          "max_ms": 9.309611,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 186.06007341697486
+        },
+        "cpu_entity": {
+          "median_ms": 173.50133,
+          "min_ms": 173.3244,
+          "max_ms": 173.67826,
+          "samples": 2,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "particles": 100000,
+      "ratio": 0.001,
+      "tag": "0001",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 11.695918500000001,
+          "min_ms": 11.429357,
+          "max_ms": 12.600781999999999,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 0.8387249999999999,
+          "min_ms": 0.829915,
+          "max_ms": 0.863344,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 13.944878833944383
+        },
+        "gpu_entity_register": {
+          "median_ms": 1.6832495,
+          "min_ms": 1.600702,
+          "max_ms": 1.738948,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 6.948416440937604
+        },
+        "cpu_element": {
+          "median_ms": 600.0044195,
+          "min_ms": 592.767456,
+          "max_ms": 613.036561,
+          "samples": 6,
+          "rounds": 2
+        },
+        "cpu_entity": {
+          "median_ms": 15.5409445,
+          "min_ms": 15.005846,
+          "max_ms": 17.039046,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 38.60797646500829
+        }
+      }
+    },
+    {
+      "particles": 100000,
+      "ratio": 0.1,
+      "tag": "01",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 33.553583,
+          "min_ms": 32.948481,
+          "max_ms": 37.405357,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 0.9034679999999999,
+          "min_ms": 0.897853,
+          "max_ms": 0.915023,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 37.13865128593376
+        },
+        "gpu_entity_register": {
+          "median_ms": 1.6492955,
+          "min_ms": 1.63806,
+          "max_ms": 1.68116,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 20.344191201637308
+        },
+        "cpu_element": {
+          "median_ms": 2479.398834,
+          "min_ms": 2454.646789,
+          "max_ms": 2524.7420960000004,
+          "samples": 6,
+          "rounds": 2
+        },
+        "cpu_entity": {
+          "median_ms": 22.022043,
+          "min_ms": 21.807234,
+          "max_ms": 22.131145,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 112.58713980351415
+        }
+      }
+    },
+    {
+      "particles": 100000,
+      "ratio": 0.83,
+      "tag": "083",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 207.73300600000002,
+          "min_ms": 206.217442,
+          "max_ms": 209.796344,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 2.5403585,
+          "min_ms": 2.536695,
+          "max_ms": 2.565703,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 81.77310643359984
+        },
+        "gpu_entity_register": {
+          "median_ms": 3.477296,
+          "min_ms": 3.455487,
+          "max_ms": 3.493105,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 59.73981104858488
+        },
+        "cpu_element": {
+          "median_ms": 15351.5360635,
+          "min_ms": 15328.442963000001,
+          "max_ms": 15717.320694,
+          "samples": 6,
+          "rounds": 2
+        },
+        "cpu_entity": {
+          "median_ms": 66.925525,
+          "min_ms": 66.55071099999999,
+          "max_ms": 67.097905,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 229.38237785209756
+        }
+      }
+    },
+    {
+      "particles": 100000,
+      "ratio": 10.0,
+      "tag": "10",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 1161.849528,
+          "min_ms": 1160.3045089999998,
+          "max_ms": 1162.6274190000001,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 21.854099,
+          "min_ms": 21.488364999999998,
+          "max_ms": 22.482084999999998,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 53.1639180366118
+        },
+        "gpu_entity_register": {
+          "median_ms": 22.5194695,
+          "min_ms": 22.043999000000003,
+          "max_ms": 22.65096,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 51.593112706318415
+        },
+        "cpu_entity": {
+          "median_ms": 537.085444,
+          "min_ms": 533.190474,
+          "max_ms": 540.980414,
+          "samples": 2,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "particles": 100000,
+      "ratio": 100.0,
+      "tag": "100",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 1785.4049805,
+          "min_ms": 1784.417849,
+          "max_ms": 1787.505858,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 59.329115,
+          "min_ms": 58.890613,
+          "max_ms": 59.9525,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 30.093234670700884
+        },
+        "gpu_entity_register": {
+          "median_ms": 61.0454425,
+          "min_ms": 60.361618,
+          "max_ms": 61.350389,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 29.247146181305837
+        },
+        "cpu_entity": {
+          "median_ms": 1721.452158,
+          "min_ms": 1721.3916,
+          "max_ms": 1721.5127160000002,
+          "samples": 2,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "particles": 1000000,
+      "ratio": 0.001,
+      "tag": "0001",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 26.973670500000004,
+          "min_ms": 26.709449,
+          "max_ms": 27.113836999999997,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 7.144856000000001,
+          "min_ms": 7.111827,
+          "max_ms": 7.191844000000001,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 3.7752574019686334
+        },
+        "gpu_entity_register": {
+          "median_ms": 10.7395775,
+          "min_ms": 10.622661,
+          "max_ms": 10.859954,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 2.5116137483062073
+        },
+        "cpu_element": {
+          "median_ms": 1191.2253899999998,
+          "min_ms": 1183.2072280000002,
+          "max_ms": 1199.861754,
+          "samples": 6,
+          "rounds": 2
+        },
+        "cpu_entity": {
+          "median_ms": 143.177395,
+          "min_ms": 142.903433,
+          "max_ms": 143.54054399999998,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 8.319926410171103
+        }
+      }
+    },
+    {
+      "particles": 1000000,
+      "ratio": 0.1,
+      "tag": "01",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 67.233667,
+          "min_ms": 67.145255,
+          "max_ms": 67.344459,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 6.750752,
+          "min_ms": 6.732328,
+          "max_ms": 6.781077,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 9.959433704570985
+        },
+        "gpu_entity_register": {
+          "median_ms": 10.33049,
+          "min_ms": 10.168385,
+          "max_ms": 10.433027,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 6.508274728497874
+        },
+        "cpu_element": {
+          "median_ms": 3457.94488,
+          "min_ms": 3427.4956589999997,
+          "max_ms": 3558.76486,
+          "samples": 6,
+          "rounds": 2
+        },
+        "cpu_entity": {
+          "median_ms": 211.5165245,
+          "min_ms": 211.47549099999998,
+          "max_ms": 211.856149,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 16.348343885538835
+        }
+      }
+    },
+    {
+      "particles": 1000000,
+      "ratio": 0.83,
+      "tag": "083",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 320.73608450000006,
+          "min_ms": 319.288038,
+          "max_ms": 322.512221,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 21.1530405,
+          "min_ms": 21.101117,
+          "max_ms": 21.176294,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 15.162646925391178
+        },
+        "gpu_entity_register": {
+          "median_ms": 24.702839,
+          "min_ms": 24.462846,
+          "max_ms": 24.941302,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 12.983774233398844
+        },
+        "cpu_element": {
+          "median_ms": 18615.087642,
+          "min_ms": 18565.843335,
+          "max_ms": 18764.872725,
+          "samples": 6,
+          "rounds": 2
+        },
+        "cpu_entity": {
+          "median_ms": 659.538542,
+          "min_ms": 658.492718,
+          "max_ms": 660.311374,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 28.224412155734182
+        }
+      }
+    },
+    {
+      "particles": 1000000,
+      "ratio": 10.0,
+      "tag": "10",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 2115.45355,
+          "min_ms": 2105.297621,
+          "max_ms": 2126.854643,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 193.237456,
+          "min_ms": 192.124884,
+          "max_ms": 193.74981599999998,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 10.947430140044899
+        },
+        "gpu_entity_register": {
+          "median_ms": 197.0025835,
+          "min_ms": 196.92701100000002,
+          "max_ms": 197.091855,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 10.738202070329704
+        },
+        "cpu_entity": {
+          "median_ms": 5273.5557659999995,
+          "min_ms": 5263.189023,
+          "max_ms": 5283.922509,
+          "samples": 2,
+          "rounds": 2
+        }
+      }
+    },
+    {
+      "particles": 1000000,
+      "ratio": 100.0,
+      "tag": "100",
+      "methods": {
+        "gpu_element": {
+          "median_ms": 4251.859688500001,
+          "min_ms": 4249.5447110000005,
+          "max_ms": 4253.065796,
+          "samples": 6,
+          "rounds": 2
+        },
+        "gpu_entity_pinned": {
+          "median_ms": 534.187039,
+          "min_ms": 533.849149,
+          "max_ms": 534.943367,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 7.959496165349681
+        },
+        "gpu_entity_register": {
+          "median_ms": 537.397508,
+          "min_ms": 536.999374,
+          "max_ms": 538.264777,
+          "samples": 6,
+          "rounds": 2,
+          "speedup_over_element": 7.911945301577395
+        },
+        "cpu_entity": {
+          "median_ms": 17174.855016,
+          "min_ms": 17156.514105,
+          "max_ms": 17193.195927,
+          "samples": 2,
+          "rounds": 2
+        }
+      }
+    }
+  ],
+  "failures": [],
+  "complete": true
+}

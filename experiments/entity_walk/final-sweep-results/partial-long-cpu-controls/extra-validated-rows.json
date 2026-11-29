@@ -1,0 +1,16 @@
+[
+  {
+    "variant": "cpu_element",
+    "profile": "cpu",
+    "round": 0,
+    "particles": 10000,
+    "ratio": 10.0,
+    "samples_ms": [
+      75373.73066700001
+    ],
+    "median_ms": 75373.73066700001,
+    "max_relative_tally_error": 1.4009631895954868e-14,
+    "elapsed_process_seconds": 205.14215175248682,
+    "log": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-results/cpu_element-n10000-ordinary-batch.log"
+  }
+]

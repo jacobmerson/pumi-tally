@@ -1,0 +1,62 @@
+[
+  {
+    "backend": "cpu",
+    "variant": "native",
+    "test": "create",
+    "result": "pass"
+  },
+  {
+    "backend": "cpu",
+    "variant": "native",
+    "test": "api",
+    "result": "pass"
+  },
+  {
+    "backend": "cpu",
+    "variant": "native",
+    "test": "score",
+    "result": "pass"
+  },
+  {
+    "backend": "cpu",
+    "variant": "native",
+    "test": "reactivation",
+    "result": "pass"
+  },
+  {
+    "backend": "cpu",
+    "variant": "native",
+    "test": "reactivation_score",
+    "result": "pass"
+  },
+  {
+    "backend": "cpu",
+    "variant": "element",
+    "test": "create",
+    "result": "pass"
+  },
+  {
+    "backend": "cpu",
+    "variant": "element",
+    "test": "api",
+    "result": "pass"
+  },
+  {
+    "backend": "cpu",
+    "variant": "element",
+    "test": "score",
+    "result": "pass"
+  },
+  {
+    "backend": "cpu",
+    "variant": "element",
+    "test": "reactivation",
+    "result": "pass"
+  },
+  {
+    "backend": "cpu",
+    "variant": "element",
+    "test": "reactivation_score",
+    "result": "pass"
+  }
+]

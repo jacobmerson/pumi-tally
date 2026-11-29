@@ -1,0 +1,7 @@
+CELL_SCORE cell=0 actual=0 expected=0
+CELL_SCORE cell=1 actual=0 expected=0
+CELL_SCORE cell=2 actual=1.6000000000000001 expected=1.6000000000000001
+CELL_SCORE cell=3 actual=0.39999999999999991 expected=0.40000000000000002
+CELL_SCORE cell=4 actual=1.5 expected=1.5
+CELL_SCORE cell=5 actual=0 expected=0
+INTEGRATED_FLUX actual=3.5 expected=3.5

@@ -1,0 +1,127 @@
+{
+  "scope": "Actual complete API, no profiler attached, original unsorted million-particle .83 bank, seven measured calls plus warmup per process, two reverse-order rounds. Pinned variants exclude one-time external host registration, which is printed separately. Per-call variant includes registration and unregistration each time.",
+  "summary": [
+    {
+      "variant": "previous_pinned",
+      "api_ms": 21.5707295,
+      "min_ms": 21.514533999999998,
+      "max_ms": 21.678356,
+      "samples": 14,
+      "speedup_over_original_driver": 14.801718180184867
+    },
+    {
+      "variant": "fixed_pinned",
+      "api_ms": 21.139504000000002,
+      "min_ms": 21.096323,
+      "max_ms": 21.244839000000002,
+      "samples": 14,
+      "speedup_over_original_driver": 15.10365896002101
+    },
+    {
+      "variant": "fixed_per_call",
+      "api_ms": 24.396523000000002,
+      "min_ms": 24.134326,
+      "max_ms": 24.635061,
+      "samples": 14,
+      "speedup_over_original_driver": 13.08726899320858
+    }
+  ],
+  "rows": [
+    {
+      "round": 0,
+      "variant": "previous_pinned",
+      "api_ms": 21.586562999999998,
+      "samples_ms": [
+        21.539534,
+        21.598852,
+        21.514533999999998,
+        21.598091999999998,
+        21.631940999999998,
+        21.537824,
+        21.586562999999998
+      ],
+      "speedup_over_original_driver": 14.790861287181292
+    },
+    {
+      "round": 0,
+      "variant": "fixed_pinned",
+      "api_ms": 21.125577,
+      "samples_ms": [
+        21.170595,
+        21.125577,
+        21.101737,
+        21.118757,
+        21.116356,
+        21.149016,
+        21.146446
+      ],
+      "speedup_over_original_driver": 15.113616020996728
+    },
+    {
+      "round": 0,
+      "variant": "fixed_per_call",
+      "api_ms": 24.161755,
+      "samples_ms": [
+        24.158455,
+        24.161755,
+        24.221354,
+        24.177915000000002,
+        24.185725,
+        24.139865999999998,
+        24.134326
+      ],
+      "speedup_over_original_driver": 13.214431608962181
+    },
+    {
+      "round": 1,
+      "variant": "fixed_per_call",
+      "api_ms": 24.617242,
+      "samples_ms": [
+        24.631681,
+        24.617242,
+        24.571692,
+        24.635061,
+        24.628302,
+        24.602332,
+        24.581573
+      ],
+      "speedup_over_original_driver": 12.969928109737069
+    },
+    {
+      "round": 1,
+      "variant": "fixed_pinned",
+      "api_ms": 21.164221,
+      "samples_ms": [
+        21.169840999999998,
+        21.132562,
+        21.128902,
+        21.244839000000002,
+        21.164221,
+        21.180920999999998,
+        21.096323
+      ],
+      "speedup_over_original_driver": 15.086019891778676
+    },
+    {
+      "round": 1,
+      "variant": "previous_pinned",
+      "api_ms": 21.559600000000003,
+      "samples_ms": [
+        21.678356,
+        21.51916,
+        21.54183,
+        21.657007,
+        21.559600000000003,
+        21.581858999999998,
+        21.53867
+      ],
+      "speedup_over_original_driver": 14.809359125401212
+    }
+  ],
+  "input_sha256": "bd1e8e44568be1089e816f5420f9d5ab80e3a719a6f1057879ab21b2ef0cb168",
+  "exe_sha256": {
+    "previous_pinned": "7e4e1da446216c00422ae9c4d8b190362805cfc5f10a6816636f1890e98f3207",
+    "fixed_pinned": "63e26cf7e31d855b82a3a1ae23bb3f60b6ea57ec5df5aadc6de44cef404d6514",
+    "fixed_per_call": "63e26cf7e31d855b82a3a1ae23bb3f60b6ea57ec5df5aadc6de44cef404d6514"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "gpu_api_tests": "6/6 passed including padded-weight CUDA memcheck and pause/reactivation",
+  "million_particles_mfp_ratio": 0.83,
+  "pinned_full_api_median_ms": 21.162989,
+  "max_relative_tally_error": 1.5981715694725104e-14,
+  "source_hashes": {
+    "src/pumitally/PumiTallyImpl.cpp": "8eca202908293583a5bf0eddcabb9bac204819ddaedd1193fa58404595642087",
+    "src/pumitally/PumiTally.h": "a05af56730c14212ff908bf1814750efb68bad271c665344b2bba61581db79d1",
+    "src/pumitally/PumiTallyImpl.h": "ce87c590fd86b822080b497f22da1441c2cce50d93391cf4adaffbdddaafe403",
+    "src/pumitally/NativeTallyTracer.cpp": "eb21647bcf311e5707ae80a09c8fe80fa8ab8acd028ef972703f59dea3148b06",
+    "src/pumitally/TrackLengthScore.h": "8c3ebef6c8885ec89ca45f9298ef20fd0b58de510cdcaf9c1ff9708c3632bce8",
+    "src/pumitally/PumiTally.cpp": "310733bf52534ab2e883d54d0f8e9381bfe4f0781d3ba71f684e613414f0aade"
+  },
+  "cpu_fixture": "prepare_cpu_fixture.py restored a byte-identical PumiTallyImpl.cpp to the measured CPU fixture",
+  "measured_gpu_source": "measured_gpu_source.patch restored the exact measured GPU-only NativeTallyTracer.cpp",
+  "pumipic_commit": "e9dec8d"
+}

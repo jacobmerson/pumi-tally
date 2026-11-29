@@ -1,0 +1,152 @@
+{
+  "scope": "Complete blocking PumiTally MoveToNextLocation API. Mesh setup and CopyInitialPosition excluded. Warmup then three measured calls per process, two reverse-order rounds. Unsorted identical uniform-start flights; no profiler. GPU pinned mode excludes one-time caller registration; register mode includes per-call registration/unregistration. CPU fused body uses direct host pointers, otherwise identical final algorithm. Single-rank DPS FP64, CPU two OpenMP threads.",
+  "corpus": {
+    "mesh": "/users/mersoj2/code/Pumi-Tally Example Case/wistell-D-bb-finemesh.osh",
+    "elements": 5716740,
+    "ordering": "original unsorted",
+    "starts": "uniform in volume-weighted tetrahedra",
+    "rows": [
+      {
+        "particles": 10000,
+        "ratio": 0.001,
+        "tag": "0001",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-10000-0001.bin",
+        "sha256": "5cb7a07da79720b468ac3249bbacf35d81bb7d36587b12cd9fbb7bc215e7c004"
+      },
+      {
+        "particles": 10000,
+        "ratio": 0.1,
+        "tag": "01",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-10000-01.bin",
+        "sha256": "4bbe1434053840971660ee5963b753e9e85d6db758c14750b933fab5bc45059a"
+      },
+      {
+        "particles": 10000,
+        "ratio": 0.83,
+        "tag": "083",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-10000-083.bin",
+        "sha256": "8a2cd39b35089ae8f0098ca0b6748f113aaaf4fee3d6823d5b2d3eee786f5259"
+      },
+      {
+        "particles": 10000,
+        "ratio": 10.0,
+        "tag": "10",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-10000-10.bin",
+        "sha256": "92214d808c56fa72f3b89467ef5f7584101b4d7e2eada12de62743672c6764c1"
+      },
+      {
+        "particles": 10000,
+        "ratio": 100.0,
+        "tag": "100",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-10000-100.bin",
+        "sha256": "291a216dc791d9976eb84a7c48394ca655e1c91e399c492cb77b41b51324c89e"
+      },
+      {
+        "particles": 100000,
+        "ratio": 0.001,
+        "tag": "0001",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-0001.bin",
+        "sha256": "6af830b78d0a27ef209129a52f8a3fe9d8116422c438088ae2290689fb8a3662"
+      },
+      {
+        "particles": 100000,
+        "ratio": 0.1,
+        "tag": "01",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-01.bin",
+        "sha256": "d81eab4122a8c76fe9e230324598a9bfcab181d6b44707ab7e81e18072c9a488"
+      },
+      {
+        "particles": 100000,
+        "ratio": 0.83,
+        "tag": "083",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-083.bin",
+        "sha256": "f33d96227e79ea717dd348efc778ddc5ed0d725d226b816ddb4ad02a8ab0ab4c"
+      },
+      {
+        "particles": 100000,
+        "ratio": 10.0,
+        "tag": "10",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-10.bin",
+        "sha256": "214bbee4d331ce75e0fdbfaffdf5140e1c5f2991a75bc9b5f496e460f114cdbf"
+      },
+      {
+        "particles": 100000,
+        "ratio": 100.0,
+        "tag": "100",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-100000-100.bin",
+        "sha256": "83cd7f08bb2ee1674ec7ce28489bf5e7e870b1e7a2190a1c5af7a2dc74f9323d"
+      },
+      {
+        "particles": 1000000,
+        "ratio": 0.001,
+        "tag": "0001",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-1000000-0001.bin",
+        "sha256": "f2e5dbb768e8da70207dad2d7b9740f6c0517ad7d3a1ee4b2439af0373a74a0e"
+      },
+      {
+        "particles": 1000000,
+        "ratio": 0.1,
+        "tag": "01",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-1000000-01.bin",
+        "sha256": "a7b5afbf7fefa7a907e52e3215ad91e25427cb4dccdaa3a8d92a2f53088b7af5"
+      },
+      {
+        "particles": 1000000,
+        "ratio": 0.83,
+        "tag": "083",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-1000000-083.bin",
+        "sha256": "bd1e8e44568be1089e816f5420f9d5ab80e3a719a6f1057879ab21b2ef0cb168"
+      },
+      {
+        "particles": 1000000,
+        "ratio": 10.0,
+        "tag": "10",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-1000000-10.bin",
+        "sha256": "b9aec6b7566ccaa66fe0e42d714280b2a1d8a59e54ed8d8729634eba68f73090"
+      },
+      {
+        "particles": 1000000,
+        "ratio": 100.0,
+        "tag": "100",
+        "input": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-input/wistell-1000000-100.bin",
+        "sha256": "73e212a0e125fb2a2c8ec1d196d1dec1394666d4db41d72269968df4fbc8bcb9"
+      }
+    ]
+  },
+  "variants": {
+    "gpu_element": {
+      "exe": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/replay-cuda/replay_transport",
+      "profile": "gpu",
+      "method": "element",
+      "sha256": "853eccf1903c1117347777ba1f435c36a5170c9dd2477250f3721a92dcb2bbda"
+    },
+    "gpu_entity_pinned": {
+      "exe": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/replay-walk-mapped/replay_transport",
+      "profile": "gpu",
+      "method": "entity",
+      "pinned": true,
+      "sha256": "63e26cf7e31d855b82a3a1ae23bb3f60b6ea57ec5df5aadc6de44cef404d6514"
+    },
+    "gpu_entity_register": {
+      "exe": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/replay-walk-mapped/replay_transport",
+      "profile": "gpu",
+      "method": "entity",
+      "pinned": false,
+      "sha256": "63e26cf7e31d855b82a3a1ae23bb3f60b6ea57ec5df5aadc6de44cef404d6514"
+    },
+    "cpu_element": {
+      "exe": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-app/cpu-direct/element/replay_transport",
+      "profile": "cpu",
+      "method": "element",
+      "sha256": "3a0a16b0ece2fee9a1b42597b8c7cf2819f50a4cb8dca394a60db6bf842d2a50"
+    },
+    "cpu_entity": {
+      "exe": "/users/mersoj2/code/pumi-pic/build/worktrees/pumi-tally-device-score/build/final-sweep-app/cpu-direct/native/replay_transport",
+      "profile": "cpu",
+      "method": "entity",
+      "sha256": "719570d92ed237ddd3cb75b51fc14c9ad2da7af5a3d2dc464266aaa524d7ab69"
+    }
+  },
+  "repetitions": 3,
+  "rounds": 2
+}

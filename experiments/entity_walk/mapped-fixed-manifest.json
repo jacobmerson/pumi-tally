@@ -1,0 +1,4 @@
+{
+  "scope": "Mapped input fusion with per-ray scalar weight cached in registers and reference to shared flux. No PumiPIC or public facade API change. PumiTally weight is constant for each supplied segment; particle-owned weight still updated. Segment-based callback source and binaries preserved under build/mapped-segment-snapshot.",
+  "source_sha256": "ccbcf1f3f89b6d7a747e0be7315ce6ea638545e53f0205ff44d11032c1134a33"
+}

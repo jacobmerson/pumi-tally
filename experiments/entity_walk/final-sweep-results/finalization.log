@@ -1,0 +1,43 @@
+{
+  "phase": "complete",
+  "session": null,
+  "scope": "15 cases x (three GPU plus two CPU variants) x two rounds; all runs serial",
+  "no_push": true,
+  "gpu_executable": "build/replay-walk-mapped/replay_transport",
+  "cpu_source": "build/final-sweep-app/src/pumitally",
+  "cpu_checks": "build/final-sweep-checks/results.json",
+  "source_difference": "CPU direct-pointer input branch enables same final fused scalar walker and fixed-weight callback; original CUDA executable preserved byte-for-byte",
+  "results": "build/final-sweep-results/comparison.json",
+  "driver": "build/run_final_sweep.py",
+  "valid_case_rounds": 138,
+  "benchmark_processes": 99,
+  "measured_calls": 390,
+  "max_relative_tally_error": 1.1713051642063917e-13,
+  "failures": [],
+  "cpu": "AMD Ryzen 9 3900X; OMP_NUM_THREADS=2; OMP_PROC_BIND=false",
+  "gpu": "RTX 2060 SUPER; sm_75",
+  "limitations": [
+    "One 3D Wistell-D mesh with 5716740 tetrahedra; no mesh-size scaling sweep",
+    "Single MPI rank and DPS backend only",
+    "Original CPU controls measured only at MFP ratios .001, .1, .83; final CPU method measured at all five ratios",
+    "Whole API combines traversal, storage, launch fusion and input handling; not pure algorithm speedup",
+    "CPU direct-host-pointer counterpart of final CUDA fused-input body",
+    "Setup, source reset and one-time external pin registration excluded; per-call-registration variant includes registration overhead",
+    "Aggregate weighted-path oracle on Wistell; separate analytic cube checks validate per-cell tallies"
+  ]
+}
+10000 0.001 9.0512 0.1880 0.5552 1.8944 GPU 48.14x CPU 294.77x
+10000 0.1 24.5824 0.2362 0.6098 2.5703 GPU 104.05x CPU 721.86x
+10000 0.83 134.7249 0.5815 0.9695 7.3886 GPU 231.70x CPU 1331.80x
+10000 10.0 1019.0005 3.7997 4.1773 54.8911 GPU 268.18x CPU 0.00x
+10000 100.0 1720.9872 8.8398 9.2496 173.5013 GPU 194.69x CPU 0.00x
+100000 0.001 11.6959 0.8387 1.6832 15.5409 GPU 13.94x CPU 38.61x
+100000 0.1 33.5536 0.9035 1.6493 22.0220 GPU 37.14x CPU 112.59x
+100000 0.83 207.7330 2.5404 3.4773 66.9255 GPU 81.77x CPU 229.38x
+100000 10.0 1161.8495 21.8541 22.5195 537.0854 GPU 53.16x CPU 0.00x
+100000 100.0 1785.4050 59.3291 61.0454 1721.4522 GPU 30.09x CPU 0.00x
+1000000 0.001 26.9737 7.1449 10.7396 143.1774 GPU 3.78x CPU 8.32x
+1000000 0.1 67.2337 6.7508 10.3305 211.5165 GPU 9.96x CPU 16.35x
+1000000 0.83 320.7361 21.1530 24.7028 659.5385 GPU 15.16x CPU 28.22x
+1000000 10.0 2115.4536 193.2375 197.0026 5273.5558 GPU 10.95x CPU 0.00x
+1000000 100.0 4251.8597 534.1870 537.3975 17174.8550 GPU 7.96x CPU 0.00x
