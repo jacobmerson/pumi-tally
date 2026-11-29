@@ -72,6 +72,20 @@ void PumiTallyImpl::MoveToNextLocation(double *particle_origin,
                                        int8_t *flying, double *weights,
                                        Omega_h::LO size) {
 
+#ifdef PUMITALLY_NATIVE_ENTITY_WALK
+  if(std::getenv("PUMITALLY_FUSED_MAPPED")) {
+    assert(size==num_particles*3);
+    p_pumi_particle_at_elem_boundary_handler->MarkAsInitial(false);
+    const int result=p_particle_tracer->move_mapped(particle_origin,particle_destinations,
+        flying,weights,num_particles,iter_count%100==0);
+    if(result>=0) {
+      ++iter_count;
+      for(Omega_h::LO p=0;p<num_particles;++p)flying[p]=0;
+      if(!result)std::printf("ERROR: Not all particles are found in mapped fused traversal\n");
+      return;
+    }
+  }
+#endif
   // *************** Start Initial Move to Origin ************************** //
   assert(size == num_particles * 3);
   CopyLocationsToBuffer(particle_origin);

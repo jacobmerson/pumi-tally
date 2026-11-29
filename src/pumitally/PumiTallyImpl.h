@@ -219,6 +219,11 @@ public:
   NativeTallyTracer(pumipic::Mesh&, PPPS*, ParticleAtElemBoundary&, double);
   ~NativeTallyTracer();
   bool search(bool migrate);
+  // Experimental blocking input fusion. Returns -1 when mapping is unavailable,
+  // zero on traversal failure, one on success. Externally pinned inputs must
+  // remain fully registered and unchanged for the duration of this call.
+  int move_mapped(double*,double*,int8_t*,double*,int,bool);
+
 };
 using DriverTracer = NativeTallyTracer;
 #else
