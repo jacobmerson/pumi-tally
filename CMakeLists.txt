@@ -54,6 +54,16 @@ set(CMAKE_BUILD_RPATH "${CMAKE_INSTALL_PREFIX}/${CMAKE_INSTALL_LIBDIR}")
 
 ################################## Create Library #################
 add_library(pumitally)
+option(PUMITALLY_NATIVE_ENTITY_WALK "Experimental fused native entity tracing" OFF)
+if(PUMITALLY_NATIVE_ENTITY_WALK)
+  target_compile_definitions(pumitally PRIVATE PUMITALLY_NATIVE_ENTITY_WALK)
+  target_sources(pumitally PRIVATE src/pumitally/NativeTallyTracer.cpp)
+endif()
+# Optional, explicit header pin for controlled before/after experiments.
+set(PUMITALLY_SEARCH_INCLUDE_DIR "" CACHE PATH "Pinned PumiPIC tracing headers")
+if(PUMITALLY_SEARCH_INCLUDE_DIR)
+  target_include_directories(pumitally BEFORE PRIVATE "${PUMITALLY_SEARCH_INCLUDE_DIR}")
+endif()
 target_sources(pumitally PRIVATE ${PUMITALLY_SOURCES})
 target_link_libraries(pumitally PRIVATE pumipic::pumipic)
 if(PUMITALLY_USE_KOKKOS_CUDA)

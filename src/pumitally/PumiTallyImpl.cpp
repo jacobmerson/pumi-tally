@@ -3,15 +3,20 @@
  */
 
 #include <Omega_h_file.hpp>
+#include <Omega_h_array_ops.hpp>
+#include <cstdlib>
 #include <Omega_h_mesh.hpp>
 #include <Omega_h_shape.hpp>
+#ifndef PUMITALLY_NATIVE_ENTITY_WALK
 #include <ParticleTracer.tpp>
 #include <pumipic_adjacency.tpp>
+#endif
 #include <pumipic_library.hpp>
 #include <pumipic_mesh.hpp>
 #include <pumipic_ptcl_ops.hpp>
 
 #include "PumiTallyImpl.h"
+#include "TrackLengthScore.h"
 
 namespace pumitally {
 std::unique_ptr<PPPS> CreateParticleDS(const Omega_h::Mesh &mesh,
@@ -45,8 +50,7 @@ PumiTallyImpl::PumiTallyImpl(const std::string &mesh_filename,
   LoadMeshAndInitParticles(argc, argv);
   InitializeParticlesInElement0(*p_picparts->mesh(), pumipic_ptcls.get());
 
-  p_particle_tracer = std::make_unique<
-      ParticleTracer<PPParticle, pumitally::ParticleAtElemBoundary>>(
+  p_particle_tracer = std::make_unique<DriverTracer>(
       *p_picparts, pumipic_ptcls.get(),
       *p_pumi_particle_at_elem_boundary_handler, 1e-8);
 }
@@ -126,7 +130,7 @@ void PumiTallyImpl::MoveToNextLocation(double *particle_origin,
 
   auto set_particle_dest =
       PS_LAMBDA(const int &e, const int &pid, const int &mask) {
-    if (mask > 0 && pid < num_particles) {
+    if (mask > 0 && pid < pumi_ps_size) {
       if (in_flight(pid) == 1) {
         particle_dest(pid, 0) = device_pos_buffer_l[pid * 3 + 0];
         particle_dest(pid, 1) = device_pos_buffer_l[pid * 3 + 1];
@@ -150,6 +154,11 @@ void PumiTallyImpl::MoveToNextLocation(double *particle_origin,
 
 void PumiTallyImpl::AccumulateBatchTally(
     const double normalization_factor) const {
+  if(std::getenv("PUMITALLY_REPLAY_CHECK")) {
+    const double sum=Omega_h::get_sum(p_picparts->mesh()->comm(),
+        Omega_h::Reals(p_pumi_particle_at_elem_boundary_handler->flux));
+    std::printf("REPLAY_BATCH_FLUX sum=%.17g\n",sum);
+  }
   p_pumi_particle_at_elem_boundary_handler->AccumulateBatchFlux(
       normalization_factor);
 #ifdef PUMI_MEASURE_TIME
@@ -202,7 +211,8 @@ void PumiTallyImpl::CopyWeightsToBuffer(double *weights) const {
   auto p_wgt = pumipic_ptcls->get<4>();
   auto copy_particle_weights =
       PS_LAMBDA(const int &e, const int &pid, const int &mask) {
-    p_wgt(pid) = weights_l[pid];
+    // DPS capacity includes padding; the input buffer contains real particles only.
+    if (mask > 0) p_wgt(pid) = weights_l[pid];
   };
   pumipic::parallel_for(pumipic_ptcls.get(), copy_particle_weights,
                         "copy particle weights");
@@ -256,44 +266,45 @@ void PumiTallyImpl::InitPUMILibrary(int &argc, char **&argv) {
   oh_lib = pumipic_lib->omega_h_lib();
 }
 
+#ifndef PUMITALLY_NATIVE_ENTITY_WALK
 void UpdateCurrentElement(PPPS *ptcls,
-                          const Omega_h::Write<Omega_h::LO> &elem_ids,
-                          const Omega_h::Write<Omega_h::LO> &next_elems) {
+                          const PPInteger &elem_ids,
+                          const PPInteger &next_elems) {
   const auto in_flight = ptcls->get<3>();
   auto move_to_next = PS_LAMBDA(const int e, const int pid, const int mask) {
     // move only if particle in flight and not leaving the domain
-    if (mask > 0 && in_flight(pid) && next_elems[pid] != -1) {
-      elem_ids[pid] = next_elems[pid];
+    if (mask > 0 && in_flight(pid) && next_elems(pid) != -1) {
+      elem_ids(pid) = next_elems(pid);
     }
   };
   pumipic::parallel_for(ptcls, move_to_next, "move to next element");
 }
 
 void ApplyVacuumBC(const Omega_h::Mesh &mesh, PPPS *ptcls,
-                   const Omega_h::Write<Omega_h::LO> &elem_ids,
-                   const Omega_h::Write<Omega_h::LO> &next_elems,
-                   const Omega_h::Write<Omega_h::LO> &ptcl_done,
-                   const Omega_h::Write<Omega_h::LO> &last_exit,
-                   const Omega_h::Write<Omega_h::LO> &x_face,
-                   const Omega_h::Write<Omega_h::Real> &inter_points) {
+                   const PPInteger &elem_ids,
+                   const PPInteger &next_elems,
+                   const PPInteger &ptcl_done,
+                   const PPInteger &last_exit,
+                   const PPInteger &x_face,
+                   const PPPoint &inter_points) {
 
   // TODO: make this a member variable of the struct
   const auto particle_destination = ptcls->get<1>();
   auto check_exposed_edges =
       PS_LAMBDA(const int e, const int pid, const int mask) {
-    if (mask > 0 && !ptcl_done[pid]) {
-      const bool reached_destination = (last_exit[pid] == -1);
+    if (mask > 0 && !ptcl_done(pid)) {
+      const bool reached_destination = (last_exit(pid) == -1);
       const bool hit_boundary =
-          ((next_elems[pid] == -1) && (elem_ids[pid] != -1));
-      ptcl_done[pid] =
-          (reached_destination || hit_boundary) ? 1 : ptcl_done[pid];
+          ((next_elems(pid) == -1) && (elem_ids(pid) != -1));
+      ptcl_done(pid) =
+          (reached_destination || hit_boundary) ? 1 : ptcl_done(pid);
 
       if (hit_boundary) { // just reached the boundary
-        x_face[pid] = last_exit[pid];
+        x_face(pid) = last_exit(pid);
         // particle reaches the boundary
-        particle_destination(pid, 0) = inter_points[pid * 3];
-        particle_destination(pid, 1) = inter_points[pid * 3 + 1];
-        particle_destination(pid, 2) = inter_points[pid * 3 + 2];
+        particle_destination(pid, 0) = inter_points(pid, 0);
+        particle_destination(pid, 1) = inter_points(pid, 1);
+        particle_destination(pid, 2) = inter_points(pid, 2);
       }
     }
   };
@@ -301,53 +312,60 @@ void ApplyVacuumBC(const Omega_h::Mesh &mesh, PPPS *ptcls,
                         "apply vacumm boundary condition");
 }
 
+#endif
+
 ParticleAtElemBoundary::ParticleAtElemBoundary(const Omega_h::LO num_elements,
                                                const Omega_h::LO capacity)
     : is_initial_track(true), flux(num_elements, 0.0, "flux"),
       flux_sum(num_elements, 0.0, "flux_sum"),
       flux_sum_sq(num_elements, 0.0, "flux_sum_sq"),
-      prev_xpoint(capacity * 3, 0.0, "prev_xpoint") {
+      prev_xpoint(native_entity_walk ? 0 : capacity * 3, 0.0, "prev_xpoint") {
   printf("[INFO] Particle handler at boundary with %d elements and %d "
          "x points size (3 * n_particles)\n",
          flux.size(), prev_xpoint.size());
 }
 
+#ifndef PUMITALLY_NATIVE_ENTITY_WALK
 void ParticleAtElemBoundary::operator()(
     const Omega_h::Mesh &mesh, pumitally::PPPS *ptcls,
-    const Omega_h::Write<Omega_h::LO> &elem_ids,
-    const Omega_h::Write<Omega_h::LO> &next_elems,
-    const Omega_h::Write<Omega_h::LO> &inter_faces,
-    const Omega_h::Write<Omega_h::LO> &last_exit,
-    const Omega_h::Write<Omega_h::Real> &inter_points,
-    const Omega_h::Write<Omega_h::LO> &ptcl_done,
+    const PPInteger &elem_ids,
+    const PPInteger &next_elems,
+    const PPInteger &inter_faces,
+    const PPInteger &last_exit,
+    const PPPoint &inter_points,
+    const PPInteger &ptcl_done,
     decltype(ptcls->get<0>())
         origin_segment, // NOLINT(performance-unnecessary-value-param)
     decltype(ptcls->get<1>()) dest_segment)
     const { // NOLINT(performance-unnecessary-value-param)
   if (!is_initial_track) {
     EvaluateFlux(ptcls, inter_points, elem_ids, ptcl_done);
-    UpdatePreviousXPoints(inter_points);
+    UpdatePreviousXPoints(ptcls, inter_points);
   }
   ApplyVacuumBC(mesh, ptcls, elem_ids, next_elems, ptcl_done, last_exit,
                 inter_faces, inter_points);
   UpdateCurrentElement(ptcls, elem_ids, next_elems);
 }
 
+#endif
+
 void ParticleAtElemBoundary::MarkAsInitial(const bool is_initial) {
   is_initial_track = is_initial;
 }
 
+#ifndef PUMITALLY_NATIVE_ENTITY_WALK
 void ParticleAtElemBoundary::UpdatePreviousXPoints(
-    const Omega_h::Write<Omega_h::Real> &xpoints) const {
+    PPPS *ptcls, const PPPoint &xpoints) const {
   OMEGA_H_CHECK_PRINTF(xpoints.size() <= prev_xpoint.size() &&
                            prev_xpoint.size() != 0,
                        "xpoints size %d is greater than prev_xpoint size %d\n",
                        xpoints.size(), prev_xpoint.size());
   const auto &prev_xpoint_l = prev_xpoint;
-  auto update = OMEGA_H_LAMBDA(const Omega_h::LO i) {
-    prev_xpoint_l[i] = xpoints[i];
+  auto update = PS_LAMBDA(int, int pid, bool mask) {
+    if (mask) for (int d=0; d<3; ++d)
+      prev_xpoint_l[pid*3+d] = xpoints(pid,d);
   };
-  Omega_h::parallel_for(xpoints.size(), update, "update previous xpoints");
+  pumipic::parallel_for(ptcls, update, "update previous xpoints");
 }
 
 void ParticleAtElemBoundary::UpdatePreviousXPoints(PPPS *ptcls) const {
@@ -368,9 +386,9 @@ void ParticleAtElemBoundary::UpdatePreviousXPoints(PPPS *ptcls) const {
 }
 
 void ParticleAtElemBoundary::EvaluateFlux(
-    PPPS *ptcls, const Omega_h::Write<Omega_h::Real> &xpoints,
-    const Omega_h::Write<Omega_h::LO> &elem_ids,
-    const Omega_h::Write<Omega_h::LO> &ptcl_done) const {
+    PPPS *ptcls, const PPPoint &xpoints,
+    const PPInteger &elem_ids,
+    const PPInteger &ptcl_done) const {
   const auto prev_xpoint_l = prev_xpoint;
   const auto flux_l = flux;
   const auto in_flight = ptcls->get<3>();
@@ -379,10 +397,10 @@ void ParticleAtElemBoundary::EvaluateFlux(
 
   auto evaluate_flux =
       PS_LAMBDA(const int &e, const int &pid, const int &mask) {
-    if ((mask > 0) && (in_flight(pid) == 1) && !ptcl_done[pid]) {
-      const Omega_h::Vector<3> dest = {xpoints_l[pid * 3 + 0],
-                                       xpoints_l[pid * 3 + 1],
-                                       xpoints_l[pid * 3 + 2]};
+    if ((mask > 0) && (in_flight(pid) == 1) && !ptcl_done(pid)) {
+      const Omega_h::Vector<3> dest = {xpoints_l(pid, 0),
+                                       xpoints_l(pid, 1),
+                                       xpoints_l(pid, 2)};
       const Omega_h::Vector<3> orig = {prev_xpoint_l[pid * 3 + 0],
                                        prev_xpoint_l[pid * 3 + 1],
                                        prev_xpoint_l[pid * 3 + 2]};
@@ -390,12 +408,13 @@ void ParticleAtElemBoundary::EvaluateFlux(
       // TODO: Get total number of particles and divide here
       const Omega_h::Real segment_length = Omega_h::norm(dest - orig);
 
-      const Omega_h::Real contribution = segment_length * p_wgt(pid);
-      Kokkos::atomic_add(&flux_l[elem_ids[pid]], contribution);
+      ScoreTrackLength(flux_l, elem_ids(pid), segment_length, p_wgt(pid));
     }
   };
   pumipic::parallel_for(ptcls, evaluate_flux, "flux evaluation loop");
 }
+
+#endif
 
 void ParticleAtElemBoundary::AccumulateBatchFlux(
     const Omega_h::Real normalization_factor) {
@@ -545,11 +564,13 @@ void PumiTallyImpl::SearchAndRebuild(const bool initial,
   }
 
   // total tracklengths are used to calculate the flux
+#ifndef PUMITALLY_NATIVE_ENTITY_WALK
   if (!initial) {
     p_pumi_particle_at_elem_boundary_handler->UpdatePreviousXPoints(
         pumipic_ptcls.get());
   }
 
+#endif
   const bool found_all = p_particle_tracer->search(migrate);
   if (!found_all) {
     printf(
@@ -600,7 +621,7 @@ void InitializeParticlesInElement0(Omega_h::Mesh &mesh,
     const auto nodes = Omega_h::gather_verts<4>(tet2node, id);
     const Omega_h::Few<Omega_h::Vector<3>, 4> tet_node_coords =
         Omega_h::gather_vectors<4, 3>(coords, nodes);
-    const auto centroid = o::average(tet_node_coords);
+    const auto centroid = Omega_h::average(tet_node_coords);
     centroid_of_el0[0] = centroid[0];
     centroid_of_el0[1] = centroid[1];
     centroid_of_el0[2] = centroid[2];
@@ -611,11 +632,18 @@ void InitializeParticlesInElement0(Omega_h::Mesh &mesh,
   auto init_loc = ptcls->get<0>();
   auto pids = ptcls->get<2>();
   auto in_fly = ptcls->get<3>();
+#ifdef PUMITALLY_NATIVE_ENTITY_WALK
+  auto entity_id=ptcls->get<5>();
+  auto entity_dim=ptcls->get<6>();
+#endif
 
   auto set_initial_positions =
       PS_LAMBDA(const int &e, const int &pid, const int &mask) {
     if (mask > 0) {
       pids(pid) = pid;
+#ifdef PUMITALLY_NATIVE_ENTITY_WALK
+      entity_id(pid)=e; entity_dim(pid)=3;
+#endif
       in_fly(pid) = 1;
       init_loc(pid, 0) = centroid_of_el0[0];
       init_loc(pid, 1) = centroid_of_el0[1];

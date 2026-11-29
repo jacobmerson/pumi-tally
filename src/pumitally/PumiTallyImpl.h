@@ -5,8 +5,14 @@
 #ifndef PUMITALLY_PUMITALLYIMPL_H
 #define PUMITALLY_PUMITALLYIMPL_H
 
+#ifdef PUMITALLY_NATIVE_ENTITY_WALK
+#include <pumipic_entity_native.hpp>
+#else
 #include <ParticleTracer.tpp>
 #include <pumipic_adjacency.tpp>
+#endif
+#include <pumipic_kktypes.hpp>
+#include <memory>
 #include <pumipic_library.hpp>
 #include <pumipic_mesh.hpp>
 
@@ -36,9 +42,18 @@ struct TallyTimes {
  * @n   3-in_advance_particle_queue,
  * @n   4-weight
  */
-using PPParticle =
+using UserParticle =
     pumipic::MemberTypes<pumipic::Vector3d, pumipic::Vector3d, Omega_h::LO,
                          Omega_h::I16, Omega_h::Real>;
+#ifdef PUMITALLY_NATIVE_ENTITY_WALK
+using PPParticle = pumipic::entity_native::Members<UserParticle>;
+inline constexpr bool native_entity_walk = true;
+#else
+inline constexpr bool native_entity_walk = false;
+using PPParticle = pumipic::SearchMembers<UserParticle>;
+using PPInteger = pumipic::SearchInteger<PPParticle>;
+using PPPoint = pumipic::SearchPoint<PPParticle>;
+#endif
 using PPPS = pumipic::ParticleStructure<PPParticle>; //!< PUMI-PiC Particle DS
 using PPExeSpace =
     Kokkos::DefaultExecutionSpace; //!< PUMI-PiC Default Execution Space
@@ -71,14 +86,15 @@ struct ParticleAtElemBoundary {
    * @param origin_segment Origin locations segment
    * @param dest_segment Destination locations segment
    */
+#ifndef PUMITALLY_NATIVE_ENTITY_WALK
   void
   operator()(const Omega_h::Mesh &mesh, pumitally::PPPS *ptcls,
-             const Omega_h::Write<Omega_h::LO> &elem_ids,
-             const Omega_h::Write<Omega_h::LO> &next_elems,
-             const Omega_h::Write<Omega_h::LO> &inter_faces,
-             const Omega_h::Write<Omega_h::LO> &last_exit,
-             const Omega_h::Write<Omega_h::Real> &inter_points,
-             const Omega_h::Write<Omega_h::LO> &ptcl_done,
+             const PPInteger &elem_ids,
+             const PPInteger &next_elems,
+             const PPInteger &inter_faces,
+             const PPInteger &last_exit,
+             const PPPoint &inter_points,
+             const PPInteger &ptcl_done,
              decltype(ptcls->get<0>())
                  origin_segment, // NOLINT(performance-unnecessary-value-param)
              decltype(ptcls->get<1>()) dest_segment)
@@ -88,7 +104,7 @@ struct ParticleAtElemBoundary {
    * @param xpoints Intersection points (flat: x0,y0,z0,x1,y1,z1,...)
    */
   void
-  UpdatePreviousXPoints(const Omega_h::Write<Omega_h::Real> &xpoints) const;
+  UpdatePreviousXPoints(PPPS *ptcls, const PPPoint &xpoints) const;
 
   /**
    * Save particle origin points as previous intersection points
@@ -111,9 +127,11 @@ struct ParticleAtElemBoundary {
    *
    * @see operator()
    */
-  void EvaluateFlux(PPPS *ptcls, const Omega_h::Write<Omega_h::Real> &xpoints,
-                    const Omega_h::Write<Omega_h::LO> &elem_ids,
-                    const Omega_h::Write<Omega_h::LO> &ptcl_done) const;
+  void EvaluateFlux(PPPS *ptcls, const PPPoint &xpoints,
+                    const PPInteger &elem_ids,
+                    const PPInteger &ptcl_done) const;
+
+#endif
 
   /**
    * Close out the current batch by folding it into the running statistics
@@ -190,6 +208,23 @@ struct ParticleAtElemBoundary {
       0; //!< Number of batches folded into @ref flux_sum
 };
 
+#ifdef PUMITALLY_NATIVE_ENTITY_WALK
+// Experimental single-rank adapter; the public PumiTally API is unchanged.
+class NativeTallyTracer {
+public:
+  struct Impl;
+private:
+  std::unique_ptr<Impl> impl_;
+public:
+  NativeTallyTracer(pumipic::Mesh&, PPPS*, ParticleAtElemBoundary&, double);
+  ~NativeTallyTracer();
+  bool search(bool migrate);
+};
+using DriverTracer = NativeTallyTracer;
+#else
+using DriverTracer = ParticleTracer<PPParticle, ParticleAtElemBoundary>;
+#endif
+
 /**
  * @brief PumiTallyImpl class
  * @details
@@ -220,7 +255,7 @@ struct PumiTallyImpl {
       p_pumi_particle_at_elem_boundary_handler; //!< Functor to call when
   //!< particles reach element
   //!< boundary
-  std::unique_ptr<ParticleTracer<PPParticle, pumitally::ParticleAtElemBoundary>>
+  std::unique_ptr<DriverTracer>
       p_particle_tracer; //!< PUMI-Pic Search Class Instance
 
   Omega_h::Write<Omega_h::Real>
